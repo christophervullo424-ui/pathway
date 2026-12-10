@@ -1,0 +1,12 @@
+{
+  "name": "pathway",
+  "private": true,
+  "version": "2.0.0",
+  "description": "A degree planner for Kent State business students, written in plain HTML, CSS and JavaScript.",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "catalog": "python3 tools/build_catalog.py"
+  }
+}

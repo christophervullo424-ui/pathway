@@ -1,0 +1,5657 @@
+{
+ "source": "Kent State University Catalog 2026-2027, course listings (catalog.kent.edu/coursesaz), retrieved 2026-11-30",
+ "courses": {
+  "ACCT 23020": {
+   "title": "Introduction To Financial Accounting",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "TAG Business"
+  },
+  "ACCT 23021": {
+   "title": "Introduction To Managerial Accounting",
+   "credits": "3",
+   "prerequisites": "ACCT 23020 or ACTT 11000",
+   "attributes": "TAG Business"
+  },
+  "ACCT 33001": {
+   "title": "Intermediate Financial Accounting I",
+   "credits": "3",
+   "prerequisites": "MATH 11012 or MATH 12002 or MATH 10051 or PHIL 21002 ; and minimum B- grade in ACCT 23020 (or ACTT 11000 ) and ACCT 23021 (or ACTT 11001 ); and minimum C grade in COMM 15000 and MATH 11010 ; and minimum 2.000 overall GPA; and Accounting major or minor",
+   "attributes": ""
+  },
+  "ACCT 33004": {
+   "title": "Introduction To Accounting Systems",
+   "credits": "3",
+   "prerequisites": "CIS 24053 ; and MATH 11012 or MATH 12002 or MATH 10051 or PHIL 21002 ; and minimum B- grade in ACCT 23021 (or ACTT 11001 ) and ACCT 23020 (or ACTT 11000 ); and minimum C grade in ENG 21011 , COMM 15000 and MATH 11010 ; and minimum 2.000 overall GPA; and Accounting major or minor",
+   "attributes": ""
+  },
+  "ACCT 33010": {
+   "title": "Cost Accounting",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33001 ; and minimum 2.000 overall GPA; and Accounting major or minor",
+   "attributes": ""
+  },
+  "ACCT 33012": {
+   "title": "Intermediate Financial Accounting Ii",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33001 ; and minimum 2.000 overall GPA; and Accounting major and minor",
+   "attributes": ""
+  },
+  "ACCT 33061": {
+   "title": "Financial Reporting Issues And Analysis",
+   "credits": "3",
+   "prerequisites": "ACCT 23021 or ACTT 11001 ; and minimum 2.000 overall GPA; not open to students declared in Accounting major",
+   "attributes": ""
+  },
+  "ACCT 33063": {
+   "title": "Cost Control And Analysis For Management",
+   "credits": "3",
+   "prerequisites": "ACCT 23021 or ACTT 11001 ; and minimum 2.000 overall GPA; not open to students declared in Accounting major or minor",
+   "attributes": ""
+  },
+  "ACCT 43009": {
+   "title": "Accounting Data Analytics",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33004 , ACCT 33010 and ACCT 33012 ; and minimum 2.000 overall GPA; and Accounting major",
+   "attributes": ""
+  },
+  "ACCT 43010": {
+   "title": "Principles Of Auditing (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33004 and ACCT 33012 ; and ENG 21011 ; and minimum 2.000 overall GPA; and Accounting major or minor",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "ACCT 43013": {
+   "title": "Advanced Management Accounting",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33004 and ACCT 33010 ; and minimum 2.000 overall GPA and Accounting major",
+   "attributes": ""
+  },
+  "ACCT 43020": {
+   "title": "Advanced Financial Accounting",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33001 and ACCT 33004 and ACCT 33010 and ACCT 33012 ; and minimum 2.500 overall GPA; and Accounting major",
+   "attributes": ""
+  },
+  "ACCT 43031": {
+   "title": "Income Taxation I - Individual Taxation",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33001 ; and minimum 2.000 overall GPA; and Accounting major or minor",
+   "attributes": ""
+  },
+  "ACCT 43033": {
+   "title": "Income Taxation Ii - Entity Taxation",
+   "credits": "3",
+   "prerequisites": "ACCT 43031 ; and minimum 2.000 overall GPA; and Accounting major",
+   "attributes": ""
+  },
+  "ACCT 43043": {
+   "title": "Internal Audit And Fraud Examination",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 43010",
+   "attributes": ""
+  },
+  "ACCT 43089": {
+   "title": "International Accounting Experience (Elr)",
+   "credits": "3",
+   "prerequisites": "ACCT 23020 and ACCT 23021 ; and Accounting major; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ACCT 43092": {
+   "title": "Accounting Internship (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33001 or ACCT 33004 ; and minimum 2.000 overall GPA; and Accounting major; and junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ACCT 43093": {
+   "title": "Variable Title Workshop In Accounting",
+   "credits": "1-3",
+   "prerequisites": "Accounting major; and senior standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 43095": {
+   "title": "Special Topics: Accounting",
+   "credits": "3",
+   "prerequisites": "Accounting major; and senior standing; special approval",
+   "attributes": ""
+  },
+  "ACCT 43096": {
+   "title": "Individual Investigation In Accounting",
+   "credits": "1-3",
+   "prerequisites": "Accounting major; and senior standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 44092": {
+   "title": "Experiential Learning In Tax (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ACCT 33001 ; and accounting major; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ACCT 53001": {
+   "title": "Financial Reporting I",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53010": {
+   "title": "Auditing Fundamentals",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53012": {
+   "title": "Financial Reporting Ii",
+   "credits": "3",
+   "prerequisites": "ACCT 53001 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53013": {
+   "title": "Advanced Management Accounting",
+   "credits": "3",
+   "prerequisites": "ACCT 33010 or ACCT 63038 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53020": {
+   "title": "Advanced Financial Accounting",
+   "credits": "3",
+   "prerequisites": "ACCT 33012 or ACCT 53012 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53033": {
+   "title": "Income Taxation Ii - Entity Taxation",
+   "credits": "3",
+   "prerequisites": "ACCT 43031 or ACCT 53041 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53041": {
+   "title": "Individual Income Tax",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53043": {
+   "title": "Internal Audit And Fraud Examination",
+   "credits": "3",
+   "prerequisites": "ACCT 43010 or ACCT 53010 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 53089": {
+   "title": "International Accounting Experience",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 53095": {
+   "title": "Special Topics: Accounting",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 63022": {
+   "title": "Professional Issues And Ethics In Accounting",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ACCT 63024": {
+   "title": "Information Technology Audit: Controls And Analytics",
+   "credits": "3",
+   "prerequisites": "ACCT 43010 or ACCT 53010 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 63031": {
+   "title": "Advanced Auditing Theory And Practice",
+   "credits": "3",
+   "prerequisites": "ACCT 43010 or ACCT 53010 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 63037": {
+   "title": "Financial Accounting For Decision Making",
+   "credits": "2",
+   "prerequisites": "Graduate standing; open only to students declared in the MBA and MA degrees",
+   "attributes": ""
+  },
+  "ACCT 63038": {
+   "title": "Managerial Accounting For Decision Making",
+   "credits": "2",
+   "prerequisites": "ACCT 63037 ; and graduate standing; open only to students declared in the MBA and MA degrees",
+   "attributes": ""
+  },
+  "ACCT 63045": {
+   "title": "Tax Research And Planning",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ACCT 63050": {
+   "title": "Advanced Accounting Analytics And Technology",
+   "credits": "3",
+   "prerequisites": "ACCT 43009 or BA 64005 ; and graduate standing",
+   "attributes": ""
+  },
+  "ACCT 63092": {
+   "title": "Internship",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 63095": {
+   "title": "Special Topics In Accounting",
+   "credits": "3",
+   "prerequisites": "Accounting major; and graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 83031": {
+   "title": "Auditing Issues",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ACCT 83033": {
+   "title": "Managerial Accounting Issues",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ACCT 83037": {
+   "title": "Financial Accounting Issues",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ACCT 83038": {
+   "title": "Basic Accounting Research Methodology",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ACCT 83091": {
+   "title": "Seminar-Selected Accounting Topics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "ACCT 83098": {
+   "title": "Research In Accounting",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "BA 24056": {
+   "title": "Business Analytics I",
+   "credits": "3",
+   "prerequisites": "MATH 11010 or MATH 11012 or MATH 12002",
+   "attributes": ""
+  },
+  "BA 34060": {
+   "title": "Operations Management",
+   "credits": "3",
+   "prerequisites": "CIS 24053 or IT 11000 ; and BA 24056 or MATH 10041 or BMRT 21004",
+   "attributes": ""
+  },
+  "BA 34156": {
+   "title": "Business Analytics Ii",
+   "credits": "3",
+   "prerequisites": "BMRT 21004 or MATH 10041 or BA 24056",
+   "attributes": ""
+  },
+  "BA 34157": {
+   "title": "Business Analytics Using Python And R",
+   "credits": "4",
+   "prerequisites": "BA 24056",
+   "attributes": ""
+  },
+  "BA 44038": {
+   "title": "Analytics In Practice",
+   "credits": "3",
+   "prerequisites": "BA 34156",
+   "attributes": ""
+  },
+  "BA 44050": {
+   "title": "Data Visualization",
+   "credits": "3",
+   "prerequisites": "Senior standing",
+   "attributes": ""
+  },
+  "BA 44051": {
+   "title": "Machine Learning",
+   "credits": "3",
+   "prerequisites": "BA 34156 ; and senior standing",
+   "attributes": ""
+  },
+  "BA 44052": {
+   "title": "Text Analysis And Natural Language Processing",
+   "credits": "3",
+   "prerequisites": "BA 34156",
+   "attributes": ""
+  },
+  "BA 44062": {
+   "title": "Supply Chain Management",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "BA 44092": {
+   "title": "Internship In Business Analytics (Elr)",
+   "credits": "3",
+   "prerequisites": "BA 34156",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "BA 44095": {
+   "title": "Special Topics In Business Analytics",
+   "credits": "3",
+   "prerequisites": "Minimum 2.250 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "BA 44099": {
+   "title": "Capstone In Business Analytics (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "BA 44051",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "BA 44152": {
+   "title": "Project Management",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "BA 54038": {
+   "title": "Analytics In Practice",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 54050": {
+   "title": "Data Visualization",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 54052": {
+   "title": "Text Analysis And Natural Language Processing",
+   "credits": "3",
+   "prerequisites": "Graduate Standing",
+   "attributes": ""
+  },
+  "BA 54095": {
+   "title": "Special Topics In Business Analytics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64005": {
+   "title": "Analytics For Decision Making",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64018": {
+   "title": "Quantitative Management Modeling",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64027": {
+   "title": "Supply Chain Management",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64036": {
+   "title": "Business Analytics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64037": {
+   "title": "Advanced Data Mining And Predictive Analytics",
+   "credits": "3",
+   "prerequisites": "BA 64036 or BA 64060 ; and graduate standing",
+   "attributes": ""
+  },
+  "BA 64060": {
+   "title": "Fundamentals Of Machine Learning",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64061": {
+   "title": "Advanced Machine Learning",
+   "credits": "3",
+   "prerequisites": "BA 64060 ; and graduate standing",
+   "attributes": ""
+  },
+  "BA 64082": {
+   "title": "Database Management And Database Analytics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64092": {
+   "title": "Internship In Business Analytics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 64099": {
+   "title": "Capstone Project In Business Analytics",
+   "credits": "3",
+   "prerequisites": "BA 64036 or BA 64060 ; and graduate standing",
+   "attributes": ""
+  },
+  "BA 74037": {
+   "title": "Advanced Data Mining And Predictive Analytics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BA 74060": {
+   "title": "Fundamentals Of Machine Learning",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BA 74061": {
+   "title": "Advanced Machine Learning",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BA 74082": {
+   "title": "Database Management And Database Analytics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BUS 10123": {
+   "title": "Exploring Business",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "BUS 10195": {
+   "title": "Special Topics",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "BUS 20192": {
+   "title": "Internship In Business (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "BUS 20195": {
+   "title": "Special Topics",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "BUS 20293": {
+   "title": "Variable Title Workshop In Business",
+   "credits": "1-3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "BUS 30062": {
+   "title": "Advanced Professional Development",
+   "credits": "3",
+   "prerequisites": "BUS 10123 and COMM 15000 and UC 10162 ; and ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "BUS 30189": {
+   "title": "International Business Experience (Elr)",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and ECON 22061 ; and special approval from instructor",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "BUS 30195": {
+   "title": "Special Topics",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "BUS 30234": {
+   "title": "International Business",
+   "credits": "3",
+   "prerequisites": "MGMT 24163",
+   "attributes": ""
+  },
+  "BUS 40192": {
+   "title": "Internship In Business (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Permission",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "BUS 40195": {
+   "title": "Special Topics",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "BUS 60092": {
+   "title": "Mba Internship",
+   "credits": "3",
+   "prerequisites": "Minimum overall 3.000 GPA; and graduate standing; and special approval",
+   "attributes": ""
+  },
+  "BUS 60095": {
+   "title": "Special Topics In Business Administration",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "BUS 60096": {
+   "title": "Individual Investigation",
+   "credits": "2-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "BUS 67093": {
+   "title": "Workshop In Advanced Business Topics",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "BUS 70095": {
+   "title": "Special Topics In Business Administration",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BUS 71094": {
+   "title": "College Teaching",
+   "credits": "1-2",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BUS 80050": {
+   "title": "Research Design",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BUS 80052": {
+   "title": "Regression Analysis",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BUS 80054": {
+   "title": "Analysis Of Variance",
+   "credits": "3",
+   "prerequisites": "BUS 80050 ; and doctoral standing",
+   "attributes": ""
+  },
+  "BUS 80056": {
+   "title": "Structural Equation Modeling",
+   "credits": "3",
+   "prerequisites": "BUS 80052 or ECON 72054 ; and doctoral standing",
+   "attributes": ""
+  },
+  "BUS 80091": {
+   "title": "Doctoral Seminar",
+   "credits": "1",
+   "prerequisites": "Admission to a PhD program",
+   "attributes": ""
+  },
+  "BUS 80095": {
+   "title": "Special Topics In Business Administration",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "BUS 80098": {
+   "title": "Research",
+   "credits": "1-3",
+   "prerequisites": "PhD standing; and special approval",
+   "attributes": ""
+  },
+  "CIS 24053": {
+   "title": "Introduction To Information Systems And Digital Technologies",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "TAG Business"
+  },
+  "CIS 24093": {
+   "title": "Variable Title Workshop In Management And Information Systems",
+   "credits": "1-6",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "CIS 34034": {
+   "title": "Business Modeling And Agile Design",
+   "credits": "3",
+   "prerequisites": "CIS 34054",
+   "attributes": ""
+  },
+  "CIS 34054": {
+   "title": "Using Information Systems And Digital Technologies For Solving Business Problems",
+   "credits": "3",
+   "prerequisites": "CIS 24053 or IT 11000 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "CIS 34167": {
+   "title": "Designing Innovative Programs And Apps",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "CIS 44008": {
+   "title": "Managing Agile Digital Transformation Projects",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "CIS 44010": {
+   "title": "Artificial Intelligence Applications In Business And Society",
+   "credits": "3",
+   "prerequisites": "Junior Standing",
+   "attributes": ""
+  },
+  "CIS 44040": {
+   "title": "Using Python For Enterprise Architecture",
+   "credits": "3",
+   "prerequisites": "CIS 34167",
+   "attributes": ""
+  },
+  "CIS 44041": {
+   "title": "Managing Cybersecurity",
+   "credits": "3",
+   "prerequisites": "CIS 24053 and CIS 34054 with a minimum C+ grade; or BA 24056 ; or ENGR 10005 and ENGR 28105 with a minimum C+ grade",
+   "attributes": ""
+  },
+  "CIS 44043": {
+   "title": "Database Design And Data Governance",
+   "credits": "3",
+   "prerequisites": "BA 24056 or CIS 24053",
+   "attributes": ""
+  },
+  "CIS 44046": {
+   "title": "How To Lead And Manage Digital Transformation",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "CIS 44048": {
+   "title": "Building Solutions For Businesses (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "CIS 34034 and CIS 44151 ; and minimum 2.250 overall GPA",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "CIS 44095": {
+   "title": "Special Topics In Computer Information Systems",
+   "credits": "3",
+   "prerequisites": "Minimum 2.250 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "CIS 44151": {
+   "title": "Innovating With Digital Technologies And Artificial Intelligence",
+   "credits": "3",
+   "prerequisites": "CIS 34054",
+   "attributes": ""
+  },
+  "CIS 44292": {
+   "title": "Business Experience And Internship (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum C+ grade in CIS 24053 ; and minimum 2.250 overall GPA",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "CIS 44293": {
+   "title": "Workshop In Professional Information Systems Certification",
+   "credits": "3",
+   "prerequisites": "Minimum C+ grade in CIS 24053 ; and minimum 2.250 overall GPA",
+   "attributes": ""
+  },
+  "CIS 44295": {
+   "title": "Special Topics In Information Systems",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "CIS 54008": {
+   "title": "Managing Agile Digital Transformation Projects",
+   "credits": "3",
+   "prerequisites": "Graduate standing; or special approval of instructor",
+   "attributes": ""
+  },
+  "CIS 54010": {
+   "title": "Artificial Intelligence Applications In Business And Society",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "CIS 54041": {
+   "title": "Managing Cybersecurity",
+   "credits": "3",
+   "prerequisites": "Admission to MBA or MSBA program; and graduate standing",
+   "attributes": ""
+  },
+  "CIS 54046": {
+   "title": "How To Lead And Manage Digital Transformation",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "CIS 54151": {
+   "title": "Innovating With Digital Technologies And Artificial Intelligence",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "CIS 54295": {
+   "title": "Special Topics In Information Systems",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "CIS 64042": {
+   "title": "Globalization And Technology Strategy",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "CIS 74042": {
+   "title": "Globalization And Technology Strategy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "CIS 84008": {
+   "title": "Theory Development In Information Systems Research",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "CIS 84009": {
+   "title": "Artificial Intelligence And Cybersecurity Management",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "CIS 84083": {
+   "title": "The Bright And Dark Sides Of Digital Technologies",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "CIS 84084": {
+   "title": "Business Value Of Digital Transformation",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "CIS 84095": {
+   "title": "Special Topics In Information Systems Research",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 15000": {
+   "title": "Introduction To Human Communication (Kadl)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Kent Core Additional, TAG Communication, Transfer Module Composition"
+  },
+  "COMM 20000": {
+   "title": "Foundations Of Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 20001": {
+   "title": "Interpersonal Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "TAG Communication"
+  },
+  "COMM 26000": {
+   "title": "Criticism Of Public Discourse (Khum)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Kent Core Humanities, Transfer Module Humanities"
+  },
+  "COMM 30000": {
+   "title": "Communication Research Methods",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 34000": {
+   "title": "Difficult Decisions In Communication (Wic)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Writing Intensive Course"
+  },
+  "COMM 35464": {
+   "title": "Argumentation And Persuasive Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 35600": {
+   "title": "Communication In Small Groups And Teams",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "TAG Communication"
+  },
+  "COMM 35852": {
+   "title": "Intercultural Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 35860": {
+   "title": "Interviewing",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 35863": {
+   "title": "Business And Professional Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 35864": {
+   "title": "Organizational Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 35902": {
+   "title": "Communication Theory",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 35912": {
+   "title": "Gender And Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 36001": {
+   "title": "Public Communication In Society",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 36500": {
+   "title": "Health Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 37091": {
+   "title": "Seminar In Communication And Popular Culture",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 40095": {
+   "title": "Special Topics In Communication Studies",
+   "credits": "1-6",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 41000": {
+   "title": "Sports Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 42000": {
+   "title": "Media, War And Propaganda",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 43000": {
+   "title": "Communication Technology And Human Interaction",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 44500": {
+   "title": "Travel And Transmedia Storytelling",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 44550": {
+   "title": "Food, Media And Foodways",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45006": {
+   "title": "Media Use And Effects",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45007": {
+   "title": "Freedom Of Speech",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45091": {
+   "title": "Seminar In Communication Studies",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45092": {
+   "title": "Internship In Communication Studies (Elr)",
+   "credits": "3-6",
+   "prerequisites": "9 credit hours of COMM coursework; and junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "COMM 45196": {
+   "title": "Independent Study: Communication Studies",
+   "credits": "1-6",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "COMM 45459": {
+   "title": "Communication And Conflict Management",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45660": {
+   "title": "Political Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45678": {
+   "title": "Social Media And Globalization",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45756": {
+   "title": "International Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45760": {
+   "title": "Media And Nationalism",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45766": {
+   "title": "Communication In A Global Society",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45776": {
+   "title": "Communication And Terrorism",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45807": {
+   "title": "High Impact Professional Speaking",
+   "credits": "3",
+   "prerequisites": "COMM 15000",
+   "attributes": ""
+  },
+  "COMM 45865": {
+   "title": "Organizational Communication Training And Development (Elr)",
+   "credits": "3",
+   "prerequisites": "COMM 35864",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "COMM 45880": {
+   "title": "Organizational Advocacy",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45902": {
+   "title": "Communication And Influence (Wic)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Writing Intensive Course"
+  },
+  "COMM 45903": {
+   "title": "Communication Campaigns (Elr)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "COMM 45957": {
+   "title": "Language In The 21St Century",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 45959": {
+   "title": "Nonverbal Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 46091": {
+   "title": "Senior Seminar (Elr)",
+   "credits": "3",
+   "prerequisites": "Senior standing",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "COMM 46507": {
+   "title": "Communication For Health And Well-Being",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 46601": {
+   "title": "Communication In Relationships",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 46605": {
+   "title": "Communication Across The Lifespan",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 46608": {
+   "title": "Family Communication",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "COMM 50095": {
+   "title": "Special Topics In Communication Studies",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 55007": {
+   "title": "Freedom Of Speech",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 55093": {
+   "title": "Variable Title Workshop In Communication Studies",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 55459": {
+   "title": "Communication And Conflict Management",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 55766": {
+   "title": "Communication In A Global Society",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 60199": {
+   "title": "Thesis I",
+   "credits": "2-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 60299": {
+   "title": "Thesis Ii",
+   "credits": "2",
+   "prerequisites": "COMM 60199 ; and graduate standing",
+   "attributes": ""
+  },
+  "COMM 61198": {
+   "title": "Masters Project In Communication Studies",
+   "credits": "3",
+   "prerequisites": "COMM 65000 and COMM 65020 and COMM 65652",
+   "attributes": ""
+  },
+  "COMM 64092": {
+   "title": "Masters Internship In Communication Studies",
+   "credits": "3",
+   "prerequisites": "COMM 65000 and COMM 65020 and COMM 65652 ; and graduate standing; and special approval",
+   "attributes": ""
+  },
+  "COMM 65000": {
+   "title": "Foundations Of Communication And Advocacy",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65020": {
+   "title": "Quantitative Research Methods In Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65040": {
+   "title": "Qualitative Research Methods In Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65070": {
+   "title": "Social Influence",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65093": {
+   "title": "Variable Title Workshop In Communication",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65096": {
+   "title": "Individual Investigation",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65591": {
+   "title": "Seminar In Communication Studies",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65652": {
+   "title": "Theories Of Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65660": {
+   "title": "Political Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65661": {
+   "title": "Communication In An Information Society",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65662": {
+   "title": "Media Effects",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65665": {
+   "title": "Personal And Mediated Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65670": {
+   "title": "Interpersonal Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65675": {
+   "title": "Communication, Uncertainty And Privacy Management",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65677": {
+   "title": "Relational Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65683": {
+   "title": "Intergroup Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65686": {
+   "title": "Intercultural And Intergroup Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65736": {
+   "title": "Global Communication And Public Diplomacy",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65794": {
+   "title": "Teaching Of College Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 65851": {
+   "title": "Organizational Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 66501": {
+   "title": "Health Communication",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "COMM 70095": {
+   "title": "Special Topics In Communication Studies",
+   "credits": "1-6",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75020": {
+   "title": "Quantitative Research Methods In Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75040": {
+   "title": "Qualitative Research Methods In Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75093": {
+   "title": "Variable Title Workshop In Communication Studies",
+   "credits": "1-6",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75096": {
+   "title": "Individual Investigation",
+   "credits": "1-6",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75591": {
+   "title": "Seminar In Communication Studies",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75652": {
+   "title": "Theories Of Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75660": {
+   "title": "Political Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75661": {
+   "title": "Communication In An Information Society",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75665": {
+   "title": "Personal And Mediated Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75670": {
+   "title": "Interpersonal Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 75794": {
+   "title": "Teaching Of College Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85000": {
+   "title": "Foundations Of Communication And Advocacy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85070": {
+   "title": "Social Influence",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85662": {
+   "title": "Media Effects",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85675": {
+   "title": "Communication, Uncertainty And Privacy Management",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85677": {
+   "title": "Relational Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85683": {
+   "title": "Intergroup Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85736": {
+   "title": "Global Communication And Public Diplomacy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 85851": {
+   "title": "Organizational Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "COMM 86501": {
+   "title": "Health Communication",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 12060": {
+   "title": "Personal Finance",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "CTAG Personal Finance"
+  },
+  "ECON 22060": {
+   "title": "Principles Of Microeconomics (Kss)",
+   "credits": "3",
+   "prerequisites": "Minimum 22 ACT math score; or minimum 530 SAT math score; or minimum 35 ALEKS Math score; or MATH 00022 with a minimum C grade or any higher level MATH course",
+   "attributes": "Kent Core Social Sciences, TAG Social and Behavioral Sciences, Transfer Module Social Sciences"
+  },
+  "ECON 22061": {
+   "title": "Principles Of Macroeconomics (Kss)",
+   "credits": "3",
+   "prerequisites": "ECON 22060",
+   "attributes": "Kent Core Social Sciences, TAG Social and Behavioral Sciences, Transfer Module Social Sciences"
+  },
+  "ECON 32025": {
+   "title": "Money, Credit And Banking",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and 22061",
+   "attributes": ""
+  },
+  "ECON 32040": {
+   "title": "Intermediate Microeconomic Theory And Applications",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and 22061",
+   "attributes": ""
+  },
+  "ECON 32041": {
+   "title": "Intermediate Macroeconomic Theory And Policy",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and 22061",
+   "attributes": ""
+  },
+  "ECON 32050": {
+   "title": "Applied Econometrics I (Elr)",
+   "credits": "3",
+   "prerequisites": "MATH 11012 or MATH 12002 ; and ECON 22060 ; and BA 24056 or MATH 10041 or MATH 20011",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ECON 32051": {
+   "title": "Applied Econometrics Ii",
+   "credits": "3",
+   "prerequisites": "ECON 32050",
+   "attributes": ""
+  },
+  "ECON 32082": {
+   "title": "Introduction To Managerial Economics",
+   "credits": "3",
+   "prerequisites": "ECON 22060 ; not open to Economics majors",
+   "attributes": ""
+  },
+  "ECON 32084": {
+   "title": "Economics Of The Environment",
+   "credits": "3",
+   "prerequisites": "ECON 22060",
+   "attributes": ""
+  },
+  "ECON 42050": {
+   "title": "Data Acquisition, Preparation And Visualization",
+   "credits": "3",
+   "prerequisites": "BA 24056 or MATH 10041 or MATH 20011",
+   "attributes": ""
+  },
+  "ECON 42070": {
+   "title": "Game Theory",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and ECON 22061",
+   "attributes": ""
+  },
+  "ECON 42072": {
+   "title": "Labor Economics: Work And Pay",
+   "credits": "3",
+   "prerequisites": "ECON 32040",
+   "attributes": ""
+  },
+  "ECON 42075": {
+   "title": "International Economic Relations",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and 22061",
+   "attributes": ""
+  },
+  "ECON 42076": {
+   "title": "Economic Development",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and 22061",
+   "attributes": ""
+  },
+  "ECON 42081": {
+   "title": "Urban Economics: Cities And Housing",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and ECON 22061",
+   "attributes": ""
+  },
+  "ECON 42085": {
+   "title": "Public Economics: Government And Policy",
+   "credits": "3",
+   "prerequisites": "ECON 22060",
+   "attributes": ""
+  },
+  "ECON 42086": {
+   "title": "Economics Of Health Care",
+   "credits": "3",
+   "prerequisites": "ECON 22060",
+   "attributes": ""
+  },
+  "ECON 42189": {
+   "title": "International Economic Experience (Elr)",
+   "credits": "3",
+   "prerequisites": "Economics major or minor; and junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ECON 42191": {
+   "title": "Senior Seminar In Economics (Wic)",
+   "credits": "3",
+   "prerequisites": "Minimum C- grade in ECON 32040 , ECON 32041 and ECON 32050",
+   "attributes": "Writing Intensive Course"
+  },
+  "ECON 42292": {
+   "title": "Internship In Economics (Elr)",
+   "credits": "3",
+   "prerequisites": "At least two of the following courses: ECON 32040 , ECON 32041 or ECON 32050 ; a minimum 2.250 overall GPA; and economics major; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ECON 42295": {
+   "title": "Special Topics In Economics",
+   "credits": "3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "ECON 42296": {
+   "title": "Individual Investigation In Economics",
+   "credits": "1-3",
+   "prerequisites": "Senior Economics major; and special approval",
+   "attributes": ""
+  },
+  "ECON 42298": {
+   "title": "Research In Economics (Elr)",
+   "credits": "1-6",
+   "prerequisites": "Senior Economics major; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ECON 42299": {
+   "title": "Senior Project (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Senior economics major; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ECON 52050": {
+   "title": "Data Acquisition, Preparation And Visualization",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 52065": {
+   "title": "Problems Of Monetary And Fiscal Policy",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 52072": {
+   "title": "Labor Economics: Work And Pay",
+   "credits": "3",
+   "prerequisites": "ECON 32040 ; and graduate standing",
+   "attributes": ""
+  },
+  "ECON 52075": {
+   "title": "International Economic Relations",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and 22061 ; and graduate standing",
+   "attributes": ""
+  },
+  "ECON 52076": {
+   "title": "Economic Development",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 52081": {
+   "title": "Urban Economics: Cities And Housing",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 52085": {
+   "title": "Public Economics: Government And Policy",
+   "credits": "3",
+   "prerequisites": "ECON 22060 ; and Graduate standing",
+   "attributes": ""
+  },
+  "ECON 52086": {
+   "title": "Economics Of Health Care",
+   "credits": "3",
+   "prerequisites": "ECON 22060 ; and graduate standing",
+   "attributes": ""
+  },
+  "ECON 52189": {
+   "title": "International Economics Experience",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ECON 52295": {
+   "title": "Special Topics In Economics",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ECON 60199": {
+   "title": "Thesis I",
+   "credits": "2-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 60299": {
+   "title": "Thesis Ii",
+   "credits": "2",
+   "prerequisites": "ECON 60199 ; and graduate standing",
+   "attributes": ""
+  },
+  "ECON 62021": {
+   "title": "Macroeconomic Environment Of Business",
+   "credits": "2",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ECON 62022": {
+   "title": "Managerial Economics",
+   "credits": "2",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ECON 62050": {
+   "title": "Microeconomic Theory I",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 62051": {
+   "title": "Macroeconomic Theory I",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 62052": {
+   "title": "Data Acquisition And Preparation For Academic Research",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 62054": {
+   "title": "Econometrics I",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 62055": {
+   "title": "Econometrics Ii",
+   "credits": "3",
+   "prerequisites": "ECON 62054 ; and graduate standing",
+   "attributes": ""
+  },
+  "ECON 62056": {
+   "title": "Time Series Analysis",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 62092": {
+   "title": "Internship In Economics",
+   "credits": "3",
+   "prerequisites": "Admitted to the Master of Arts in Economics program; and special approval",
+   "attributes": ""
+  },
+  "ECON 62095": {
+   "title": "Special Topics In Economics",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ECON 62096": {
+   "title": "Independent Study",
+   "credits": "1-3",
+   "prerequisites": "Graduation standing; and special approval",
+   "attributes": ""
+  },
+  "ECON 62199": {
+   "title": "Thesis I",
+   "credits": "2-6",
+   "prerequisites": "Graduate standing and special approval of adviser",
+   "attributes": ""
+  },
+  "ECON 62299": {
+   "title": "Thesis Ii",
+   "credits": "2",
+   "prerequisites": "ECON 62199 ; and graduate standing",
+   "attributes": ""
+  },
+  "ECON 64004": {
+   "title": "Quantitative Methods In Business Administration I",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ECON 72021": {
+   "title": "Macroeconomic Environment Of Business",
+   "credits": "2",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72022": {
+   "title": "Managerial Economics",
+   "credits": "2",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72050": {
+   "title": "Microeconomic Theory I",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72051": {
+   "title": "Macroeconomic Theory I",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72052": {
+   "title": "Data Acquisition And Preparation For Academic Research",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72054": {
+   "title": "Econometrics I",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72055": {
+   "title": "Econometrics Ii",
+   "credits": "3",
+   "prerequisites": "ECON 62054 ; and doctoral standing",
+   "attributes": ""
+  },
+  "ECON 72056": {
+   "title": "Time Series Analysis",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ECON 74004": {
+   "title": "Quantitative Methods In Business Administration I",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 01001": {
+   "title": "Introduction To College Writing-Stretch",
+   "credits": "3",
+   "prerequisites": "ACT English score of 0-17; or SAT Evidence Based Reading and Writing score of 200-470; or WritePlacer score of 0-3; or Accuplacer Reading Comprehension score of 200-249 and WritePlacer score of 4",
+   "attributes": ""
+  },
+  "ENG 02008": {
+   "title": "Esl Grammar And Writing Beginner 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02009": {
+   "title": "Esl Grammar And Writing Beginner 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02010": {
+   "title": "Esl Grammar And Writing Pre-Intermediate 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02011": {
+   "title": "Esl Grammar And Writing Pre-Intermediate 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02012": {
+   "title": "Esl Writing And Grammar Intermediate 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02013": {
+   "title": "Esl Grammar And Writing Intermediate 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02014": {
+   "title": "Esl Academic Writing 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02108": {
+   "title": "Esl Reading And Vocabulary Beginner 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02109": {
+   "title": "Esl Reading And Vocabulary Beginner 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02110": {
+   "title": "Esl Reading And Vocabulary Pre-Intermediate 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02111": {
+   "title": "Esl Reading And Vocabulary Pre-Intermediate 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02112": {
+   "title": "Esl Reading And Vocabulary Intermediate 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02113": {
+   "title": "Esl Reading And Vocabulary Intermediate 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02114": {
+   "title": "Esl Academic Reading 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02208": {
+   "title": "Esl Listening And Speaking Beginner 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02209": {
+   "title": "Esl Listening And Speaking Beginner 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02210": {
+   "title": "Esl Listening And Speaking Pre-Intermediate 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02211": {
+   "title": "Esl Listening And Speaking Pre-Intermediate 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02212": {
+   "title": "Esl Listening And Speaking Intermediate 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02213": {
+   "title": "Esl Listening And Speaking Intermediate 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 02214": {
+   "title": "Esl Academic Listening And Speaking 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 11002": {
+   "title": "College Writing-Stretch (Kcmp)",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ENG 01001 ; and special approval",
+   "attributes": "Kent Core Composition, Transfer Module Composition"
+  },
+  "ENG 11011": {
+   "title": "College Writing (Kcmp)",
+   "credits": "3",
+   "prerequisites": "ACT English score of 18-25; or SAT Evidence Based Reading and Writing score of 480-590; or Accuplacer Reading Comprehension score of 250 or higher and WritePlacer score of 4; or WritePlacer score of 5 or higher",
+   "attributes": "Kent Core Composition, Transfer Module Composition"
+  },
+  "ENG 12011": {
+   "title": "Esl Academic Writing 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12012": {
+   "title": "Esl Writing For Academic Disciplines 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12013": {
+   "title": "Esl Writing For Academic Disciplines 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12014": {
+   "title": "Esl Academic Reading 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12095": {
+   "title": "Special Topics In English As Second Language",
+   "credits": "1-3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12111": {
+   "title": "Esl Advanced Academic Reading 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12112": {
+   "title": "Esl Advanced Academic Reading 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12211": {
+   "title": "Esl Academic Listening And Speaking 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12212": {
+   "title": "Esl Advanced Academic Speaking And Listening 1",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12213": {
+   "title": "Esl Advanced Academic Speaking And Listening 2",
+   "credits": "3",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12507": {
+   "title": "Esl Debate",
+   "credits": "1",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12508": {
+   "title": "Esl Public Speaking",
+   "credits": "1",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12605": {
+   "title": "Esl American Culture I",
+   "credits": "2",
+   "prerequisites": "None (placement and registration done by the department)",
+   "attributes": ""
+  },
+  "ENG 12707": {
+   "title": "Esl Business English I",
+   "credits": "2",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "ENG 12708": {
+   "title": "Esl Business English Ii",
+   "credits": "2",
+   "prerequisites": "ENG 12707 with a minimum C- grade; and special approval",
+   "attributes": ""
+  },
+  "ENG 20002": {
+   "title": "Introduction To Technical Writing",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence Based Reading and Writing score of 600 or higher; or minimum C- grade in ENG 11002 , ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 20021": {
+   "title": "Introduction To Creative Writing",
+   "credits": "3",
+   "prerequisites": "Minimum 26 ACT combined English/writing score; or minimum 600 SAT writing score; or ENG 11002 , or ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 21001": {
+   "title": "Introduction To Ethnic Literature Of The United States",
+   "credits": "3",
+   "prerequisites": "Minimum 26 ACT combined English/writing score; or minimum 600 SAT writing score; or ENG 11002 or ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 21002": {
+   "title": "Introduction To Women'S Literature",
+   "credits": "3",
+   "prerequisites": "Minimum 26 ACT combined English/writing score; or minimum 600 SAT writing score; or ENG 11002 or ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 21003": {
+   "title": "Introduction To Lgbt Literature",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 21011": {
+   "title": "Research Writing (Kcmp)",
+   "credits": "3",
+   "prerequisites": "Minimum C- grade in ENG 11002 or ENG 11011 or HONR 10197 ; or ACT English score of 26 or higher; or SAT Evidence Based Reading and Writing score of 600 or higher",
+   "attributes": "Kent Core Composition, Transfer Module Composition"
+  },
+  "ENG 21054": {
+   "title": "Introduction To Shakespeare (Khum)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Kent Core Humanities, Transfer Module Humanities"
+  },
+  "ENG 22071": {
+   "title": "Stories That Built The World: Heroes, Quests And Legends (Khum)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Kent Core Humanities, Transfer Module Humanities"
+  },
+  "ENG 22072": {
+   "title": "Stories To Save The World: Literature And The Future Of Humanity (Khum)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Kent Core Humanities, TAG Arts and Humanities, Transfer Module Humanities"
+  },
+  "ENG 22073": {
+   "title": "Major Modern Writers: British And United States (Khum)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Kent Core Humanities, Transfer Module Humanities"
+  },
+  "ENG 24001": {
+   "title": "Introduction To Literary Study",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "TAG Arts and Humanities"
+  },
+  "ENG 24002": {
+   "title": "Introduction To Composition Theory",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 25001": {
+   "title": "Literature In English I",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": "TAG Arts and Humanities"
+  },
+  "ENG 25002": {
+   "title": "Literature In English Ii",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence Based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": "TAG Arts and Humanities"
+  },
+  "ENG 25004": {
+   "title": "Literature In The United States I",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence Based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": "TAG Arts and Humanities"
+  },
+  "ENG 25005": {
+   "title": "Literature In The United States Ii",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": "TAG Arts and Humanities"
+  },
+  "ENG 26001": {
+   "title": "Popular Forms Of Literature",
+   "credits": "3",
+   "prerequisites": "Minimum 26 ACT combined English/writing score; or minimum 600 SAT writing score; or ENG 11002 ; or ENG 11011 ; or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 26095": {
+   "title": "Sophomore Special Topics",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 30050": {
+   "title": "Writing And Rhetoric In A Digital Age",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30051": {
+   "title": "Writing, Rhetoric And New Media",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30053": {
+   "title": "Writing For Video Games",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30062": {
+   "title": "Principles Of Technical Writing",
+   "credits": "3",
+   "prerequisites": "Minimum C- grade in ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30063": {
+   "title": "Professional Writing",
+   "credits": "3",
+   "prerequisites": "Minimum C- grade in ENG 21011 or HONR 10297 ; and junior standing",
+   "attributes": "TAG Business"
+  },
+  "ENG 30064": {
+   "title": "Argumentative Prose Writing",
+   "credits": "3",
+   "prerequisites": "Minimum C- grade in ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30065": {
+   "title": "Expository Prose Writing",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30066": {
+   "title": "Writing In The Public Sphere (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum C- grade in ENG 21011 or HONR 10297",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 30067": {
+   "title": "Fiction Writing I",
+   "credits": "3",
+   "prerequisites": "ENG 20021",
+   "attributes": ""
+  },
+  "ENG 30068": {
+   "title": "Fiction Writing Ii",
+   "credits": "3",
+   "prerequisites": "ENG 30067",
+   "attributes": ""
+  },
+  "ENG 30069": {
+   "title": "Poetry Writing I",
+   "credits": "3",
+   "prerequisites": "ENG 20021",
+   "attributes": ""
+  },
+  "ENG 30070": {
+   "title": "Poetry Writing Ii",
+   "credits": "3",
+   "prerequisites": "ENG 30069",
+   "attributes": ""
+  },
+  "ENG 30071": {
+   "title": "Creative Nonfiction",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30074": {
+   "title": "Grammar For Editing",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30075": {
+   "title": "Starting A Novel",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 30095": {
+   "title": "Junior Special Topics",
+   "credits": "3",
+   "prerequisites": "Junior standing",
+   "attributes": ""
+  },
+  "ENG 31001": {
+   "title": "Fundamental English Grammar",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 31002": {
+   "title": "History Of The English Language",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 31003": {
+   "title": "Linguistics",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 31004": {
+   "title": "Lexicology/Lexicography",
+   "credits": "3",
+   "prerequisites": "ENG 31003",
+   "attributes": ""
+  },
+  "ENG 31005": {
+   "title": "Child Second Language Acquisition",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 31006": {
+   "title": "World Englishes (Wic)",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": "Writing Intensive Course"
+  },
+  "ENG 31007": {
+   "title": "Pedagogy For Teaching English As A Second Language",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 31008": {
+   "title": "Grammar For Teaching English As A Second/Foreign Language",
+   "credits": "3",
+   "prerequisites": "ENG 31001",
+   "attributes": ""
+  },
+  "ENG 31009": {
+   "title": "Adult Second Language Acquisition",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 31010": {
+   "title": "The Bilingual Mental Lexicon",
+   "credits": "3",
+   "prerequisites": "ENG 31003",
+   "attributes": ""
+  },
+  "ENG 31012": {
+   "title": "Gender And Language",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 31095": {
+   "title": "Special Topics In Linguistics",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 32001": {
+   "title": "Children'S Literature",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 32002": {
+   "title": "Literature For Young Adults",
+   "credits": "3",
+   "prerequisites": "ACT English score of 26 or higher; or SAT Evidence based Reading and Writing score of 600 or higher; or ENG 11002 , ENG 11011 , or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 33001": {
+   "title": "U.S. Literature To 1865",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 33002": {
+   "title": "U.S. Literature From 1865 To 1945",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 33003": {
+   "title": "U.S. Literature From 1945 To Present",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 33005": {
+   "title": "Native American Literature",
+   "credits": "3",
+   "prerequisites": "ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 33010": {
+   "title": "African-American Literature To 1900",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 33012": {
+   "title": "Modern African-American Literature",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 33013": {
+   "title": "Africana Women'S Literature",
+   "credits": "3",
+   "prerequisites": "ENG 11011",
+   "attributes": ""
+  },
+  "ENG 33014": {
+   "title": "African-American Women'S Literature",
+   "credits": "3",
+   "prerequisites": "ENG 11011",
+   "attributes": ""
+  },
+  "ENG 33015": {
+   "title": "African Literatures",
+   "credits": "3",
+   "prerequisites": "ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 34001": {
+   "title": "Medieval Literature",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34002": {
+   "title": "British Literature, 1500-1660",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34003": {
+   "title": "British Literature, 1660-1800",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34004": {
+   "title": "British Literature, 1800-1900",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34005": {
+   "title": "British And Irish Literature, 1900-Present",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34011": {
+   "title": "World Literature In English",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34021": {
+   "title": "Women'S Literature",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34031": {
+   "title": "Short Story",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34041": {
+   "title": "Fairy Tales",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34055": {
+   "title": "Shakespeare",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34065": {
+   "title": "Chaucer",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34070": {
+   "title": "Knights And Outlaws In Literature And Culture",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 34090": {
+   "title": "Shakespeare In Performance (Elr)",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 34095": {
+   "title": "Special Topics:Major Author Studies",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 35105": {
+   "title": "Literature, Culture And Environment",
+   "credits": "3",
+   "prerequisites": "ENG 11011 or HONR 10197",
+   "attributes": ""
+  },
+  "ENG 35201": {
+   "title": "The Bible As Literature",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 35301": {
+   "title": "Lesbian, Gay, Bisexual And Transgender: Critical Perspectives",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 35401": {
+   "title": "Science Fiction",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 36005": {
+   "title": "Film And Narrative",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENG 37001": {
+   "title": "Classical Rhetoric",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 38001": {
+   "title": "Critical Theory And Reading",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297 ; and ENG 24001",
+   "attributes": ""
+  },
+  "ENG 38002": {
+   "title": "Rhetoric And Writing Studies",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297 ; and ENG 24001",
+   "attributes": ""
+  },
+  "ENG 38895": {
+   "title": "Special Topics In Writing",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 39095": {
+   "title": "Special Topics In Literary History",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 39495": {
+   "title": "Special Topics In Literature",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 39595": {
+   "title": "Special Topics In Literary Criticism",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 39895": {
+   "title": "Special Topics In Rhetoric, Composition And Writing",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 39995": {
+   "title": "Special Topics Cultural Studies",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": ""
+  },
+  "ENG 40072": {
+   "title": "How To Edit Professionally",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297 ; and junior standing",
+   "attributes": ""
+  },
+  "ENG 40073": {
+   "title": "How To Publish: Books And Beyond",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297 ; and junior standing",
+   "attributes": ""
+  },
+  "ENG 40089": {
+   "title": "International Experience: Themes In Study Abroad (Elr)",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297 ; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 40099": {
+   "title": "Writing Portfolio (Elr)",
+   "credits": "2",
+   "prerequisites": "Creative Writing minor or Professional and Technical Writing minor; and junior standing",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41001": {
+   "title": "Sociolinguistics In Schooling (Wic)",
+   "credits": "3",
+   "prerequisites": "ENG 21011 or HONR 10297",
+   "attributes": "Writing Intensive Course"
+  },
+  "ENG 41003": {
+   "title": "Language Curriculum, Materials And Assessment",
+   "credits": "3",
+   "prerequisites": "ENG 31007",
+   "attributes": ""
+  },
+  "ENG 41092": {
+   "title": "Esl Practicum In Intensive English Programs (Elr)",
+   "credits": "3",
+   "prerequisites": "",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41093": {
+   "title": "Variable Title Workshop In English",
+   "credits": "1-6",
+   "prerequisites": "Junior standing",
+   "attributes": ""
+  },
+  "ENG 41094": {
+   "title": "College Teaching Assistant (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Senior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41096": {
+   "title": "Individual Investigation",
+   "credits": "1-3",
+   "prerequisites": "Junior standing; and special approval of instructor and department",
+   "attributes": ""
+  },
+  "ENG 41098": {
+   "title": "Guided Research In English (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41192": {
+   "title": "Esl Practicum In A P-12 Setting (Elr)",
+   "credits": "3",
+   "prerequisites": "ENG 31005",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41198": {
+   "title": "Research Assistant In English (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41392": {
+   "title": "Student Teaching (Elr)",
+   "credits": "9",
+   "prerequisites": "CULT 29535 and EPSY 29525 and ETEC 39525 ; and eligibility for student teaching; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41492": {
+   "title": "Tutoring Of Writing (Elr)",
+   "credits": "1-3",
+   "prerequisites": "ENG 21011 or HONR 10297 with a minimum C grade",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 41525": {
+   "title": "Inquiry Into Professional Practice",
+   "credits": "3",
+   "prerequisites": "CULT 29535 and EPSY 29525 and ETEC 39525",
+   "attributes": ""
+  },
+  "ENG 42092": {
+   "title": "Writing Internship (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 42192": {
+   "title": "Service Learning In English Studies (Elr)",
+   "credits": "3",
+   "prerequisites": "Junior standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 43092": {
+   "title": "Teaching Poetry In The Schools (Elr)",
+   "credits": "3",
+   "prerequisites": "Sophomore standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENG 49091": {
+   "title": "Senior Seminar (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "ENG 38001 or ENG 38002 ; and English major",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "ENG 49095": {
+   "title": "Senior And Graduate Special Topics",
+   "credits": "3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "ENG 51525": {
+   "title": "Inquiry Into Professional Practice",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 53392": {
+   "title": "Student Teaching",
+   "credits": "6",
+   "prerequisites": "Eligibility for student teaching; graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ENG 59095": {
+   "title": "Senior And Graduate Special Topics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 61000": {
+   "title": "Introduction To Research And Pedagogy In Critical Reading",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 61094": {
+   "title": "Introduction To Research In The Teaching Of College Writing",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 62291": {
+   "title": "Seminar In British Literature, 1800 To Present",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63001": {
+   "title": "Methodology Of Teaching English As A Second Language",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63033": {
+   "title": "Theories In Second Language Acquisition",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63034": {
+   "title": "Sociolinguistics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63038": {
+   "title": "Teaching Literature And Culture",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63039": {
+   "title": "Second Language Curriculum And Assessment",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63040": {
+   "title": "Linguistics For The Language Professions",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63041": {
+   "title": "Descriptive Grammar Of English",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63043": {
+   "title": "Second Language Writing",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63044": {
+   "title": "Second Language Reading",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63045": {
+   "title": "English For Specific Purposes",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63046": {
+   "title": "Second Language Listening And Speaking",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63047": {
+   "title": "Heritage Languages And Second Language Learning",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63048": {
+   "title": "Sociocultural Theory And Foreign And Second Language Acquisition",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63049": {
+   "title": "Second Language Research Methods",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 63391": {
+   "title": "Seminar: Linguistics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 64070": {
+   "title": "Writing Poetry",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 64071": {
+   "title": "Writing Fiction",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65012": {
+   "title": "Reading And Interpreting Research On Writing",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65022": {
+   "title": "Rhetorical Theory: Greek And Roman",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65027": {
+   "title": "Role Of Composition",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65035": {
+   "title": "Linguistics For Rhetoricians",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65051": {
+   "title": "Literacy: Functions, Practices And History",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65052": {
+   "title": "Writing Activity As Social Practice",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 65053": {
+   "title": "Writing Technologies",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66051": {
+   "title": "Shakespeare",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66101": {
+   "title": "Literature Of The United States Through The Civil War",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66103": {
+   "title": "Ethnic Literature Of The United States",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66104": {
+   "title": "African-American Literature",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66302": {
+   "title": "Post-Colonial Literature In English",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66491": {
+   "title": "Literary Movements",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66501": {
+   "title": "Narrative Literature",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66502": {
+   "title": "Dramatic Literature",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66592": {
+   "title": "Practicum In Tutoring Writing",
+   "credits": "1",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66595": {
+   "title": "Special Topics: Authors And Authorship",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66705": {
+   "title": "Narrative Functions And Consequences",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66706": {
+   "title": "Understanding Research Methods And Design In Literature And Writing Studies",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66707": {
+   "title": "Practicing Narrative Research Methods And Design",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66791": {
+   "title": "Seminar: British And Irish Literature",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66891": {
+   "title": "Seminar: Literature Of The United States",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66895": {
+   "title": "Special Topics",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 66991": {
+   "title": "Seminar: Genre",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 67104": {
+   "title": "Social And Cultural Theory And Criticism",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 67591": {
+   "title": "Seminar: Theory And Criticism",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 67691": {
+   "title": "Seminar: Scholarly Editing",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 68093": {
+   "title": "Variable Title Workshop In English",
+   "credits": "2-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 68096": {
+   "title": "Individual Investigation",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 68392": {
+   "title": "Practicum In Teaching College English",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 68492": {
+   "title": "Practicum In Teaching International Students",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "ENG 68592": {
+   "title": "Practicum In Teaching P-12 English Language Learners",
+   "credits": "3",
+   "prerequisites": "TESL Education concentration in the Teaching English as a Second Language major; and graduate standing",
+   "attributes": ""
+  },
+  "ENG 69199": {
+   "title": "Thesis I",
+   "credits": "2-6",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "ENG 69299": {
+   "title": "Thesis Ii",
+   "credits": "2",
+   "prerequisites": "ENG 69199 ; and graduate standing",
+   "attributes": ""
+  },
+  "ENG 72291": {
+   "title": "Seminar In British Literature, 1800 To Present",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 73001": {
+   "title": "Methodology Of Teaching English As A Second Language",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 73033": {
+   "title": "Theories In Second Language Acquisition",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 73034": {
+   "title": "Sociolinguistics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 73391": {
+   "title": "Seminar:Linguistics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 74070": {
+   "title": "Writing Poetry",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 74071": {
+   "title": "Writing Fiction",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75012": {
+   "title": "Reading And Interpreting Research On Writing",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75022": {
+   "title": "Rhetorical Theory: Greek And Roman",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75027": {
+   "title": "Role Of Composition",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75035": {
+   "title": "Linguistics For Rhetoricians",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75051": {
+   "title": "Literacy: Functions, Practices And History",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75052": {
+   "title": "Writing Activity As Social Practice",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 75053": {
+   "title": "Writing Technologies",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76051": {
+   "title": "Shakespeare",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76101": {
+   "title": "Literature Of The United States Through The Civil War",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76103": {
+   "title": "Ethnic Literature Of The United States",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76104": {
+   "title": "African-American Literature",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76302": {
+   "title": "Post-Colonial Literature In English",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76491": {
+   "title": "Literary Movements",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76501": {
+   "title": "Narrative Literature",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76502": {
+   "title": "Dramatic Literature",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76592": {
+   "title": "Practicum In Tutoring Writing",
+   "credits": "1",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76595": {
+   "title": "Special Topics: Authors And Authorship",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76705": {
+   "title": "Narrative Functions And Consequences",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76706": {
+   "title": "Understanding Research Methods And Design In Literature And Writing Studies",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76707": {
+   "title": "Practicing Narrative Research Methods And Design",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76791": {
+   "title": "Seminar: British And Irish Literature",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76891": {
+   "title": "Seminar: Literature Of The United States",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76895": {
+   "title": "Special Topics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 76991": {
+   "title": "Seminar: Genre",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 77104": {
+   "title": "Social And Cultural Theory And Criticism",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 77591": {
+   "title": "Seminar: Theory And Criticism",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 77691": {
+   "title": "Seminar: Scholarly Editing",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 78093": {
+   "title": "Variable Title Workshop In English",
+   "credits": "2-6",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 78096": {
+   "title": "Individual Investigation",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 78392": {
+   "title": "Practicum In Teaching College English",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83038": {
+   "title": "Teaching Literature And Culture",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83039": {
+   "title": "Second Language Curriculum And Assessment",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83040": {
+   "title": "Linguistics For The Language Professions",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83041": {
+   "title": "Descriptive Grammar Of English",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83043": {
+   "title": "Second Language Writing",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83044": {
+   "title": "Second Language Reading",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83045": {
+   "title": "English For Specific Purposes",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83046": {
+   "title": "Second Language Listening And Speaking",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83047": {
+   "title": "Heritage Languages And Second Language Learning",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83048": {
+   "title": "Sociocultural Theory And Foreign And Second Language Acquisition",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 83049": {
+   "title": "Second Language Research Methods",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 85024": {
+   "title": "Domain Rhetorics And The Construction Of Knowledge",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 85041": {
+   "title": "Field Research Methods In Writing",
+   "credits": "3",
+   "prerequisites": "9 credit hours from the following courses: ENG 73034 , ENG 75012 , ENG 75022 , ENG 75051 , ENG 75052 , ENG 75053 ; and doctoral standing",
+   "attributes": ""
+  },
+  "ENG 85042": {
+   "title": "Discourse Analysis",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 85054": {
+   "title": "Studies In Literacy And Community",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 85055": {
+   "title": "The Nature And Relationship Of Academic And Non-Academic Literacy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "ENG 85056": {
+   "title": "Introduction To The Study Of Writing Assessment: Research, Theory And Practice",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENG 85057": {
+   "title": "Rhetorical Methods",
+   "credits": "3",
+   "prerequisites": "ENG 75012 and ENG 75022 ; and doctoral standing",
+   "attributes": ""
+  },
+  "ENG 88492": {
+   "title": "Practicum In Teaching International Students",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "ENTR 27056": {
+   "title": "Introduction To Entrepreneurship",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "CTAG Entrepreneurship"
+  },
+  "ENTR 27466": {
+   "title": "Speaker Series In Entrepreneurship",
+   "credits": "1",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENTR 37040": {
+   "title": "Entrepreneurial Tools",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 with a minimum C grade; minimum 2.000 overall GPA; and Entrepreneurship major or minor or Arts Entrepreneurship minor",
+   "attributes": ""
+  },
+  "ENTR 37045": {
+   "title": "Sales In The Entrepreneurial Venture",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 ; and minimum 2.000 overall GPA; and Entrepreneurship major or minor or Arts Entrepreneurship Minor",
+   "attributes": ""
+  },
+  "ENTR 37065": {
+   "title": "Entrepreneurial Finance",
+   "credits": "3",
+   "prerequisites": "ECON 22060 and ENTR 27056 ; minimum 2.000 overall GPA; and Entrepreneurship major or minor or Arts Entrepreneurship minor",
+   "attributes": ""
+  },
+  "ENTR 37070": {
+   "title": "Social Entrepreneurship",
+   "credits": "3",
+   "prerequisites": "ENTR 27056",
+   "attributes": ""
+  },
+  "ENTR 37075": {
+   "title": "Entrepreneurial Marketing",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 ; and minimum 2.000 overall GPA; and Entrepreneurship major or minor; or Arts Entrepreneurship minor",
+   "attributes": ""
+  },
+  "ENTR 37080": {
+   "title": "New Venture Creation (Wic)",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 ; and ENTR 37040 with a minimum C grade; and ENTR 37065 or FIN 36053 ; minimum 2.000 overall GPA; and Entrepreneurship major or minor",
+   "attributes": "Writing Intensive Course"
+  },
+  "ENTR 37195": {
+   "title": "Special Topics In Entrepreneurship I",
+   "credits": "1-4",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENTR 45096": {
+   "title": "Individual Investigation In Entrepreneurship",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "ENTR 47047": {
+   "title": "Strategic Dilemmas In Entrepreneurship",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 with a minimum C grade; minimum 2.000 overall GPA; and Entrepreneurship major or minor; and junior or senior standing",
+   "attributes": ""
+  },
+  "ENTR 47048": {
+   "title": "Entrepreneurial Experience I (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in ENTR 37080 and minimum 2.000 overall GPA; and Entrepreneurship major",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENTR 47049": {
+   "title": "Entrepreneurial Experience Ii",
+   "credits": "3",
+   "prerequisites": "ENTR 47048 ; and minimum 2.000 overall GPA; and Entrepreneurship major and minor",
+   "attributes": ""
+  },
+  "ENTR 47091": {
+   "title": "Seminar In Entrepreneurship",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 ; and student in the College of Business Administration; and junior or senior standing",
+   "attributes": ""
+  },
+  "ENTR 47189": {
+   "title": "International Experience In Entrepreneurship (Elr)",
+   "credits": "3",
+   "prerequisites": "ENTR 27056 ; and Entrepreneurship major or minor; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENTR 47195": {
+   "title": "Special Topics In Entrepreneurship Ii",
+   "credits": "1-4",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "ENTR 47289": {
+   "title": "International Entrepreneurship: The Italian Perspective (Elr)",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "ENTR 47292": {
+   "title": "Entrepreneurial Internship (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and Entrepreneurship major; and special approval",
+   "attributes": "Experiential Learning Requirement University Catalog Street Address 800 E. Summit St. Kent, OH 44240 Mailing Address P.O"
+  },
+  "FIN 26051": {
+   "title": "An Introduction To Bitcoin And Cryptocurrency",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "FIN 26074": {
+   "title": "Legal Environment Of Business",
+   "credits": "3",
+   "prerequisites": "Sophomore standing",
+   "attributes": "TAG Business"
+  },
+  "FIN 26086": {
+   "title": "Principles Of Financial Modeling",
+   "credits": "3",
+   "prerequisites": "CIS 24053 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "FIN 26280": {
+   "title": "Golden Flash Asset Management Member",
+   "credits": "1",
+   "prerequisites": "Special permission by department chair",
+   "attributes": ""
+  },
+  "FIN 26295": {
+   "title": "Special Topics In Finance I",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "FIN 36040": {
+   "title": "Personal Financial Planning",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; course is not open to Finance majors or minors; and junior standing",
+   "attributes": ""
+  },
+  "FIN 36051": {
+   "title": "The Financial System",
+   "credits": "3",
+   "prerequisites": "ACCT 23020 or ACTT 11000 ; and ECON 22060 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "FIN 36053": {
+   "title": "Business Finance",
+   "credits": "3",
+   "prerequisites": "ACCT 23020 or ACTT 11000 ; and ECON 22060 ; and ECON 22061 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "FIN 36054": {
+   "title": "Intermediate Corporate Finance",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in FIN 26085 (or FIN 26086 ), FIN 36053 , ENG 21011 (or HONR 10297 ), COMM 15000 and MATH 11010 (or MATH 10675 or MATH 10775 ); and minimum 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 36059": {
+   "title": "Intermediate Investments",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in the following courses: FIN 26085 or FIN 26086 ; and FIN 36053 ; and minimum 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 36061": {
+   "title": "Principles Of Real Estate",
+   "credits": "3",
+   "prerequisites": "FIN 36053 with a minimum C grade; and minimum overall 2.000 GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 36063": {
+   "title": "Individual Investment Strategies",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "FIN 36072": {
+   "title": "Law Of Commercial Transactions",
+   "credits": "3",
+   "prerequisites": "FIN 26074 or BMRT 21000 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "FIN 36086": {
+   "title": "Advanced Financial Modeling",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in FIN 26085 (or FIN 26086 ), FIN 36053 , ENG 21011 (or HONR 10297 ) and COMM 15000 ; and MATH 11010 (or MATH 10675 or MATH 10775 ); minimum 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 36280": {
+   "title": "Golden Flash Asset Management Junior Officer",
+   "credits": "2",
+   "prerequisites": "Special approval from department chair",
+   "attributes": ""
+  },
+  "FIN 46051": {
+   "title": "Fintech And Cryptocurrencies: The Future Of Finance",
+   "credits": "3",
+   "prerequisites": "FIN 36054 or FIN 36059",
+   "attributes": ""
+  },
+  "FIN 46055": {
+   "title": "Advanced Derivative Securities",
+   "credits": "3",
+   "prerequisites": "FIN 36059 ; and minimum 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 46056": {
+   "title": "Advanced Fixed Income Management",
+   "credits": "3",
+   "prerequisites": "FIN 36051 and FIN 36059 ; and minimum 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 46059": {
+   "title": "Applied Financial Management Strategies (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "FIN 36054 ; and MATH 10041 or BA 24056 ; and minimum 2.000 overall GPA; and Finance major",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "FIN 46061": {
+   "title": "Real Estate Finance",
+   "credits": "3",
+   "prerequisites": "FIN 36051 and FIN 36054 or FIN 36059 ; and 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 46064": {
+   "title": "International Business Finance",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in FIN 36053 ; and minimum 2.000 overall GPA; and Finance major or minor or International Business minor",
+   "attributes": ""
+  },
+  "FIN 46067": {
+   "title": "Advanced Portfolio Analysis",
+   "credits": "3",
+   "prerequisites": "FIN 36051 and FIN 36059 ; and minimum 2.000 overall GPA; and finance major or minor",
+   "attributes": ""
+  },
+  "FIN 46068": {
+   "title": "Commercial Bank Management",
+   "credits": "3",
+   "prerequisites": "FIN 36051 ; and FIN 36054 or FIN 36059 ; and minimum 2.000 overall GPA; and Finance major or minor",
+   "attributes": ""
+  },
+  "FIN 46089": {
+   "title": "International Finance Experience (Elr)",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "FIN 46096": {
+   "title": "Individual Investigation In Finance",
+   "credits": "1-3",
+   "prerequisites": "Minimum 2.500 overall GPA; and finance major; and special approval",
+   "attributes": ""
+  },
+  "FIN 46192": {
+   "title": "Internship In Finance (Elr)",
+   "credits": "3",
+   "prerequisites": "FIN 26086 or FIN 36051 or FIN 36053 ; and a minimum 2.500 overall GPA; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "FIN 46280": {
+   "title": "Golden Flash Asset Management Senior Officer",
+   "credits": "3",
+   "prerequisites": "Special approval by the department chair",
+   "attributes": ""
+  },
+  "FIN 46295": {
+   "title": "Special Topics In Finance Ii",
+   "credits": "1-3",
+   "prerequisites": "FIN 36053 ; and minimum 2.500 overall GPA; and finance major; and senior standing",
+   "attributes": ""
+  },
+  "FIN 56051": {
+   "title": "Fintech And Cryptocurrencies: The Future Of Finance",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56055": {
+   "title": "Advanced Derivative Securities",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56056": {
+   "title": "Advanced Fixed Income Management",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56059": {
+   "title": "Applied Financial Management Strategies",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56061": {
+   "title": "Real Estate Finance",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56064": {
+   "title": "International Business Finance",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56067": {
+   "title": "Advanced Portfolio Analysis",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56068": {
+   "title": "Commercial Bank Management",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 56089": {
+   "title": "International Finance Experience",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "FIN 56280": {
+   "title": "Golden Flash Asset Management Director",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval from the department chair",
+   "attributes": ""
+  },
+  "FIN 66040": {
+   "title": "International Issues In Banking And Finance",
+   "credits": "3",
+   "prerequisites": "FIN 66060 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 66050": {
+   "title": "Law And Ethics",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "FIN 66060": {
+   "title": "Managerial Finance",
+   "credits": "2",
+   "prerequisites": "ACCT 63037 ; and graduate standing",
+   "attributes": ""
+  },
+  "FIN 86061": {
+   "title": "Theories Of Financial Decision-Making",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "FIN 86062": {
+   "title": "Seminar In Corporate Finance",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "FIN 86064": {
+   "title": "Seminar In Financial Institutions",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "FIN 86066": {
+   "title": "Seminar In Investments",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "FIN 86391": {
+   "title": "Seminar In Financial Topics",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "HRM 34180": {
+   "title": "Human Resource Management",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 or BMRT 11009 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 34189": {
+   "title": "International Experience In Human Resource Management (Elr)",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and minimum 2.000 overall GPA; and sophomore standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "HRM 44091": {
+   "title": "Seminar In Human Resource Management",
+   "credits": "3",
+   "prerequisites": "HRM 34180 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 44183": {
+   "title": "Developing And Training Human Resources In Organizations",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 44185": {
+   "title": "Staffing Human Resources",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and a minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 44195": {
+   "title": "Advanced Topics In Human Resource Management",
+   "credits": "3",
+   "prerequisites": "HRM 34180 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 44445": {
+   "title": "Global Human Resource Management (Wic)",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and minimum 2.000 overall GPA; and student must be enrolled in the human resource management major or minor; and senior standing",
+   "attributes": "Writing Intensive Course"
+  },
+  "HRM 44492": {
+   "title": "Business Experience And Internship In Human Resource Management (Elr)",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and a minimum 2.000 overall GPA; and must be enrolled in the human resource management major or minor",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "HRM 44495": {
+   "title": "Special Topics In Human Resource Management",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "HRM 44499": {
+   "title": "Human Resource Business Consulting And Projects (Elr)",
+   "credits": "3",
+   "prerequisites": "HRM 34180 minimum C grade; and minimum 2.000 overall GPA; and student must be enrolled in the human resource management minor or major",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "HRM 44660": {
+   "title": "Performance Management And Compensation Systems",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 44763": {
+   "title": "Human Resource Analytics And Erp Systems",
+   "credits": "3",
+   "prerequisites": "HRM 34180 with a minimum C grade; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "HRM 54091": {
+   "title": "Seminar In Human Resource Management",
+   "credits": "3",
+   "prerequisites": "Business administration major; and graduate standing",
+   "attributes": ""
+  },
+  "HRM 54183": {
+   "title": "Development And Training Human Resources In Organizations",
+   "credits": "3",
+   "prerequisites": "Business administration major within the master of business administration degree; and graduate standing",
+   "attributes": ""
+  },
+  "HRM 54185": {
+   "title": "Staffing Human Resources",
+   "credits": "3",
+   "prerequisites": "Business administration major within the master of business administration degree",
+   "attributes": ""
+  },
+  "HRM 54445": {
+   "title": "Global Human Resource Management",
+   "credits": "3",
+   "prerequisites": "Business administration major within the master of business administration degree; and graduate standing",
+   "attributes": ""
+  },
+  "HRM 54660": {
+   "title": "Performance Management And Compensation Systems",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "HRM 64263": {
+   "title": "Employee Selection And Appraisal",
+   "credits": "3",
+   "prerequisites": "HRM 64271 ; and graduate standing",
+   "attributes": ""
+  },
+  "HRM 64271": {
+   "title": "Human Resource Management",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "HRM 64399": {
+   "title": "Applied Topics In Human Resource Management",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "HRM 74263": {
+   "title": "Employee Selection And Appraisal",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "HRM 84108": {
+   "title": "Acquiring Human Resources",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "HRM 84191": {
+   "title": "Seminar In Human Resource Management",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "HRM 84261": {
+   "title": "Strategic Decision-Making And Human Resource Management",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "HRM 84263": {
+   "title": "Optimizing Human Resources",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MATH 00020": {
+   "title": "Pre-Algebra",
+   "credits": "2",
+   "prerequisites": "0-9 ALEKS math score",
+   "attributes": ""
+  },
+  "MATH 00021": {
+   "title": "Basic Algebra I",
+   "credits": "2",
+   "prerequisites": "Minimum 10 ALEKS math score",
+   "attributes": ""
+  },
+  "MATH 00022": {
+   "title": "Basic Algebra Ii",
+   "credits": "2",
+   "prerequisites": "Minimum 25 ALEKS math score; or MATH 00021 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 00095": {
+   "title": "Special Topics In Mathematics",
+   "credits": "1-4",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "MATH 10038": {
+   "title": "Statistical Thinking",
+   "credits": "2",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "MATH 10040": {
+   "title": "Introductory Statistics Plus (Kmcr)",
+   "credits": "5",
+   "prerequisites": "ALEKS Math score between 25 and 34; or MATH 00021 with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, TAG Mathematics, Transfer Module Mathematics"
+  },
+  "MATH 10041": {
+   "title": "Introductory Statistics (Kmcr)",
+   "credits": "4",
+   "prerequisites": "Minimum 22 ACT math score; or minimum 530 SAT math score; or minimum 35 ALEKS math score; or MATH 00022 or MATH 10038 with minimum C grade; or MATH 10050 or any higher-level Mathematics (MATH) course",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 10050": {
+   "title": "Quantitative Reasoning Plus (Kmcr)",
+   "credits": "5",
+   "prerequisites": "None",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, TAG Mathematics, Transfer Module Mathematics"
+  },
+  "MATH 10051": {
+   "title": "Quantitative Reasoning (Kmcr)",
+   "credits": "4",
+   "prerequisites": "Minimum 22 ACT math score; or minimum 530 SAT math score; or minimum 35 ALEKS Math score; or MATH 00022 with a minimum C grade; or any higher level MATH course",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 10475": {
+   "title": "Algebraic Thinking",
+   "credits": "2",
+   "prerequisites": "MATH 00022 with a minimum C grade; or minimum 22 ACT math score; or minimum 530 SAT math score; or ALEKS math score between 35-44",
+   "attributes": ""
+  },
+  "MATH 10675": {
+   "title": "Algebra For Calculus Boost (Kmcr)",
+   "credits": "5",
+   "prerequisites": "MATH 00022 with a minimum C grade; or minimum 22 ACT math score; or minimum 530 SAT math score; or ALEKS math score between 35 and 44",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 10771": {
+   "title": "Basic Mathematical Concepts I Plus (Kmcr)",
+   "credits": "5",
+   "prerequisites": "Minimum 35 ALEKS math score; or minimum 22 ACT math score; or minimum 530 SAT math score; or MATH 00022 with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning"
+  },
+  "MATH 10772": {
+   "title": "Modeling Algebra Plus (Kmcr)",
+   "credits": "5",
+   "prerequisites": "Minimum 35 ALEKS math score; or minimum 22 ACT math score; or minimum 530 SAT math score; or MATH 00022 with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning"
+  },
+  "MATH 10775": {
+   "title": "Algebra For Calculus Plus (Kmcr)",
+   "credits": "4",
+   "prerequisites": "MATH 10475 or MATH 10772 with a minimum C grade; or ALEKS math score between 45 and 54",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 11008": {
+   "title": "Explorations In Modern Mathematics (Kmcr)",
+   "credits": "3",
+   "prerequisites": "Minimum 35 ALEKS math score; or minimum 22 ACT math score; or MATH 00022 or any higher MATH course with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning"
+  },
+  "MATH 11009": {
+   "title": "Modeling Algebra (Kmcr)",
+   "credits": "4",
+   "prerequisites": "Minimum 45 ALEKS math score",
+   "attributes": "Kent Core Mathematics and Critical Reasoning"
+  },
+  "MATH 11010": {
+   "title": "Algebra For Calculus (Kmcr)",
+   "credits": "3",
+   "prerequisites": "MATH 10772 or MATH 11009 with a minimum B grade; or minimum 55 ALEKS math score",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 11012": {
+   "title": "Intuitive Calculus (Kmcr)",
+   "credits": "3",
+   "prerequisites": "Minimum 67 ALEKS math score; or minimum C grade in MATH 10675 or MATH 10775 or MATH 11010",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 11022": {
+   "title": "Trigonometry (Kmcr)",
+   "credits": "3",
+   "prerequisites": "Minimum 67 ALEKS math score; or minimum C grade in MATH 10675 or MATH 10775 or MATH 11010",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 12002": {
+   "title": "Analytic Geometry And Calculus I (Kmcr)",
+   "credits": "5",
+   "prerequisites": "Minimum 78 ALEKS math score; or MATH 11022 with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 12003": {
+   "title": "Analytic Geometry And Calculus Ii",
+   "credits": "5",
+   "prerequisites": "MATH 12002 or MATH 12012 with a minimum C grade",
+   "attributes": "Transfer Module Mathematics"
+  },
+  "MATH 12011": {
+   "title": "Calculus With Precalculus I (Kmcr)",
+   "credits": "3",
+   "prerequisites": "Minimum 67 ALEKS math score",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 12012": {
+   "title": "Calculus With Precalculus Ii (Kmcr)",
+   "credits": "3",
+   "prerequisites": "MATH 12011 with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 12013": {
+   "title": "Brief Calculus Ii",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 12002 or MATH 12012 or MATH 12021",
+   "attributes": ""
+  },
+  "MATH 12021": {
+   "title": "Calculus For Life Sciences",
+   "credits": "4",
+   "prerequisites": "Minimum 78 ALEKS math score; or MATH 11022 or MATH 12011 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 12022": {
+   "title": "Probability And Statistics For Life Sciences",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 12002 or MATH 12012 or MATH 12021",
+   "attributes": ""
+  },
+  "MATH 14001": {
+   "title": "Basic Mathematical Concepts I (Kmcr)",
+   "credits": "4",
+   "prerequisites": "MATH 10675 or any higher level MATH course (except MATH 11008 ) with a minimum C grade; or minimum 45 ALEKS math score",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 14002": {
+   "title": "Basic Mathematical Concepts Ii (Kmcr)",
+   "credits": "4",
+   "prerequisites": "MATH 10771 or MATH 14001 with a minimum C grade",
+   "attributes": "Kent Core Mathematics and Critical Reasoning, Transfer Module Mathematics"
+  },
+  "MATH 19099": {
+   "title": "Field Experience In Mathematics Instruction (Elr)",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MATH 20011": {
+   "title": "Decision-Making Under Uncertainty",
+   "credits": "3",
+   "prerequisites": "MATH 12002 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 20095": {
+   "title": "Special Topics In Mathematics",
+   "credits": "1-5",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MATH 21001": {
+   "title": "Linear Algebra",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 11012 or MATH 12002 or MATH 12012 or MATH 12021",
+   "attributes": "TAG Mathematics"
+  },
+  "MATH 21002": {
+   "title": "Applied Linear Algebra",
+   "credits": "3",
+   "prerequisites": "Minimum C grades in MATH 12002 or MATH 11012 or MATH 12012 or MATH 12021",
+   "attributes": ""
+  },
+  "MATH 21092": {
+   "title": "Computer Practicum (Elr)",
+   "credits": "2",
+   "prerequisites": "None",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MATH 22005": {
+   "title": "Analytic Geometry And Calculus Iii",
+   "credits": "4",
+   "prerequisites": "MATH 12003 with a minimum C grade",
+   "attributes": "TAG Mathematics"
+  },
+  "MATH 23022": {
+   "title": "Discrete Structures For Computer Science",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 11009 or MATH 11010 or MATH 11022 , or ALEKS score of 78",
+   "attributes": ""
+  },
+  "MATH 30011": {
+   "title": "Basic Probability And Statistics",
+   "credits": "3",
+   "prerequisites": "Minimum 67 ALEKS math score; or minimum C grade in MATH 10675 or MATH 10775 or MATH 11010 ; or any course MATH 11012 to MATH 12022 ; or any course MATH 20000 to MATH 49999",
+   "attributes": ""
+  },
+  "MATH 30055": {
+   "title": "Mathematical Theory Of Interest",
+   "credits": "3",
+   "prerequisites": "MATH 12003 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 31011": {
+   "title": "Proofs In Discrete Mathematics",
+   "credits": "3",
+   "prerequisites": "MATH 12002 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 32044": {
+   "title": "Ordinary Differential Equations",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in the following courses: MATH 12003 or MATH 12013 ; and MATH 21001 or MATH 21002",
+   "attributes": "TAG Mathematics"
+  },
+  "MATH 32051": {
+   "title": "Mathematical Methods In The Physical Sciences I",
+   "credits": "4",
+   "prerequisites": "MATH 12003 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 32052": {
+   "title": "Mathematical Methods In The Physical Sciences Ii",
+   "credits": "4",
+   "prerequisites": "MATH 32051 with a minimum C grade; or MATH 21001 and MATH 22005 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 34001": {
+   "title": "Fundamental Concepts Of Algebra",
+   "credits": "3",
+   "prerequisites": "MATH 12002 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 34002": {
+   "title": "Fundamental Concepts Of Geometry",
+   "credits": "3",
+   "prerequisites": "MATH 12002 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 38001": {
+   "title": "Hands-On Mathematics",
+   "credits": "3",
+   "prerequisites": "MATH 12003 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40011": {
+   "title": "Probability Theory And Applications",
+   "credits": "3",
+   "prerequisites": "MATH 22005 or MATH 32051 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40012": {
+   "title": "Theory Of Statistics (Wic)",
+   "credits": "3",
+   "prerequisites": "MATH 40011 with a minimum C grade",
+   "attributes": "Writing Intensive Course"
+  },
+  "MATH 40015": {
+   "title": "Applied Statistics",
+   "credits": "3",
+   "prerequisites": "MATH 21001 or MATH 21002 with a minimum C grade; and MATH 12022 with a minimum B grade or MATH 20011 with a minimum C grade or MATH 30011 with a minimum B grade or MATH 40012 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40024": {
+   "title": "Computational Statistics",
+   "credits": "3",
+   "prerequisites": "MATH 21001 or MATH 21002 with a minimum C grade; and MATH 12022 with a minimum B grade or MATH 20011 with a minimum C grade or MATH 30011 with a minimum B grade or MATH 40012 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40028": {
+   "title": "Statistical Learning",
+   "credits": "3",
+   "prerequisites": "MATH 40015 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40051": {
+   "title": "Topics In Probability Theory And Stochastic Processes",
+   "credits": "3",
+   "prerequisites": "MATH 40011 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40055": {
+   "title": "Actuarial Mathematics I (Elr) (Wic)",
+   "credits": "4",
+   "prerequisites": "MATH 30055 and MATH 40011 with a minimum C grade",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MATH 40056": {
+   "title": "Actuarial Mathematics Ii",
+   "credits": "4",
+   "prerequisites": "MATH 40055 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40059": {
+   "title": "Stochastic Actuarial Models",
+   "credits": "3",
+   "prerequisites": "MATH 40011 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 40093": {
+   "title": "Variable Title Workshop In Mathematics",
+   "credits": "1-6",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MATH 41001": {
+   "title": "Modern Algebra I (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "MATH 22005 or MATH 32051 with a minimum C grade; and MATH 31011 with a minimum C grade",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MATH 41002": {
+   "title": "Modern Algebra Ii (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 41001",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MATH 41021": {
+   "title": "Theory Of Matrices",
+   "credits": "3",
+   "prerequisites": "MATH 21001 and MATH 22005 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 41038": {
+   "title": "Intermediate Logic",
+   "credits": "3",
+   "prerequisites": "Actuarial Mathematics major or Applied Mathematics major or Applied Mathematics minor or Applied Statistics minor or Mathematics major or Mathematics minor; and junior standing",
+   "attributes": ""
+  },
+  "MATH 42001": {
+   "title": "Analysis I (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "MATH 22005 or MATH 32051 with a minimum C grade; and MATH 31011 with a minimum C grade",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MATH 42002": {
+   "title": "Analysis Ii (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "MATH 42001 with a minimum C grade",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MATH 42011": {
+   "title": "Mathematical Optimization",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 21001 and MATH 22005 or MATH 32051",
+   "attributes": ""
+  },
+  "MATH 42021": {
+   "title": "Graph Theory And Combinatorics",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 12003 or MATH 12013 ; and MATH 21001 or MATH 21002",
+   "attributes": ""
+  },
+  "MATH 42024": {
+   "title": "Numbers And Games",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 21001 or MATH 21002",
+   "attributes": ""
+  },
+  "MATH 42031": {
+   "title": "Mathematical Models And Dynamical Systems",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in the following courses: MATH 22005 and MATH 32044 ; or MATH 32052",
+   "attributes": ""
+  },
+  "MATH 42039": {
+   "title": "Modeling Projects (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "MATH 42031 with a minimum C grade",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MATH 42041": {
+   "title": "Advanced Calculus",
+   "credits": "3",
+   "prerequisites": "MATH 21001 with a minimum C grade; and MATH 22005 or MATH 32051",
+   "attributes": ""
+  },
+  "MATH 42045": {
+   "title": "Partial Differential Equations",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in the following courses: MATH 22005 and MATH 32044 ; or MATH 32052",
+   "attributes": ""
+  },
+  "MATH 42048": {
+   "title": "Complex Variables",
+   "credits": "3",
+   "prerequisites": "MATH 22005 or MATH 32051 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 42201": {
+   "title": "Numerical Linear Algebra",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in the following courses: CS 10062 or CS 13001 or ( CS 13011 and CS 13012 ) or ( ENGR 15300 and ENGR 15301 ) or ENGR 15302 ; and MATH 12003 or MATH 12013 ; and MATH 21001 or MATH 21002 or MATH 32051",
+   "attributes": ""
+  },
+  "MATH 42202": {
+   "title": "Numerical Approximation And Optimization",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in the following courses: CS 10062 or CS 13001 or ( CS 13011 and CS 13012 ) or ( ENGR 15300 and ENGR 15301 ) or ENGR 15302 ; and ( MATH 22005 and MATH 32044 ) or MATH 32052",
+   "attributes": ""
+  },
+  "MATH 45011": {
+   "title": "Differential Geometry",
+   "credits": "3",
+   "prerequisites": "MATH 22005 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 45021": {
+   "title": "Euclidean Geometry",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 21001 or MATH 21002",
+   "attributes": ""
+  },
+  "MATH 45022": {
+   "title": "Linear Geometry",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 21001 or MATH 21002",
+   "attributes": ""
+  },
+  "MATH 46001": {
+   "title": "Elementary Topology",
+   "credits": "3",
+   "prerequisites": "MATH 22005 with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 47011": {
+   "title": "Theory Of Numbers",
+   "credits": "3",
+   "prerequisites": "Minimum C grade in MATH 12003 or MATH 12013",
+   "attributes": ""
+  },
+  "MATH 47021": {
+   "title": "History Of Mathematics",
+   "credits": "3",
+   "prerequisites": "MATH 23022 or higher with a minimum C grade",
+   "attributes": ""
+  },
+  "MATH 49992": {
+   "title": "Internship In Mathematics (Elr)",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MATH 49995": {
+   "title": "Selected Topics In Mathematics And Its Applications",
+   "credits": "1-4",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MATH 49996": {
+   "title": "Individual Study",
+   "credits": "1-4",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MATH 50011": {
+   "title": "Probability Theory And Applications",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MATH 50012": {
+   "title": "Theory Of Statistics",
+   "credits": "3",
+   "prerequisites": "MATH 40011 or MATH 50011 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50015": {
+   "title": "Applied Statistics",
+   "credits": "3",
+   "prerequisites": "Applied Mathematics major or Data Science major or Pure Mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50024": {
+   "title": "Computational Statistics",
+   "credits": "3",
+   "prerequisites": "Applied Mathematics major or Data Science major or Pure Mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50028": {
+   "title": "Statistical Learning",
+   "credits": "3",
+   "prerequisites": "MATH 40015 or MATH 50015 ; and MATH 40024 or MATH 50024 ; and Applied Mathematics major or Data Science major or Pure Mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50051": {
+   "title": "Topics In Probability Theory And Stochastic Processes",
+   "credits": "3",
+   "prerequisites": "MATH 50011 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50055": {
+   "title": "Actuarial Mathematics I",
+   "credits": "4",
+   "prerequisites": "MATH 30055 and MATH 50011 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50056": {
+   "title": "Actuarial Mathematics Ii",
+   "credits": "4",
+   "prerequisites": "MATH 50055 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 50059": {
+   "title": "Stochastic Actuarial Models",
+   "credits": "3",
+   "prerequisites": "MATH 40011 or MATH 50011 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 51001": {
+   "title": "Modern Algebra I",
+   "credits": "3",
+   "prerequisites": "MATH 21001 and MATH 22005 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 51002": {
+   "title": "Modern Algebra Ii",
+   "credits": "3",
+   "prerequisites": "MATH 41001 or MATH 51001 ; and applied mathematics or pure mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 51021": {
+   "title": "Theory Of Matrices",
+   "credits": "3",
+   "prerequisites": "MATH 21001 and MATH 22005 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 51038": {
+   "title": "Intermediate Logic",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MATH 52001": {
+   "title": "Analysis I",
+   "credits": "3",
+   "prerequisites": "Applied mathematics or pure mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52002": {
+   "title": "Analysis Ii",
+   "credits": "3",
+   "prerequisites": "MATH 42001 or MATH 52001 ; and applied mathematics or pure mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52011": {
+   "title": "Mathematical Optimization",
+   "credits": "3",
+   "prerequisites": "MATH 21001 and MATH 22005 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52021": {
+   "title": "Graph Theory And Combinatorics",
+   "credits": "3",
+   "prerequisites": "MATH 12003 and MATH 21001 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52024": {
+   "title": "Numbers And Games",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 52031": {
+   "title": "Mathematical Models And Dynamical Systems",
+   "credits": "3",
+   "prerequisites": "MATH 32044 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52039": {
+   "title": "Modeling Projects",
+   "credits": "3",
+   "prerequisites": "MATH 52031 with a minimum C grade; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52041": {
+   "title": "Advanced Calculus",
+   "credits": "3",
+   "prerequisites": "MATH 21001 and MATH 22005",
+   "attributes": ""
+  },
+  "MATH 52045": {
+   "title": "Partial Differential Equations",
+   "credits": "3",
+   "prerequisites": "Applied Mathematics or Pure Mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52048": {
+   "title": "Complex Variables",
+   "credits": "3",
+   "prerequisites": "Applied mathematics or pure mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52201": {
+   "title": "Numerical Linear Algebra",
+   "credits": "3",
+   "prerequisites": "Applied Mathematics or Pure Mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 52202": {
+   "title": "Numerical Approximation And Optimization",
+   "credits": "3",
+   "prerequisites": "Applied Mathematics or Pure Mathematics major; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 55011": {
+   "title": "Differential Geometry",
+   "credits": "3",
+   "prerequisites": "MATH 22005 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 55021": {
+   "title": "Euclidean Geometry",
+   "credits": "3",
+   "prerequisites": "MATH 21001 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 55022": {
+   "title": "Linear Geometry",
+   "credits": "3",
+   "prerequisites": "MATH 21001 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 56001": {
+   "title": "Elementary Topology",
+   "credits": "3",
+   "prerequisites": "MATH 22005 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 57011": {
+   "title": "Theory Of Numbers",
+   "credits": "3",
+   "prerequisites": "MATH 12003 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 57021": {
+   "title": "History Of Mathematics",
+   "credits": "3",
+   "prerequisites": "One course MATH 23022 or higher; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 57095": {
+   "title": "Special Topics: Mathematics And Its Applications",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing or special approval",
+   "attributes": ""
+  },
+  "MATH 59893": {
+   "title": "Variable Title Workshop In Mathematics",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 60051": {
+   "title": "Probability I",
+   "credits": "4",
+   "prerequisites": "MATH 40011 or MATH 42002 or MATH 50011 or MATH 52002 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 60052": {
+   "title": "Probability Ii",
+   "credits": "3",
+   "prerequisites": "MATH 60051 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 60061": {
+   "title": "Mathematical Statistics I",
+   "credits": "4",
+   "prerequisites": "MATH 42002 or MATH 52002 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 60062": {
+   "title": "Mathematical Statistics Ii",
+   "credits": "3",
+   "prerequisites": "MATH 60061 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 60070": {
+   "title": "Financial Mathematics",
+   "credits": "3",
+   "prerequisites": "MATH 50051 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 60091": {
+   "title": "Seminar In Statistics And Probability",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 60093": {
+   "title": "Variable Title Workshop In Mathematics",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 60194": {
+   "title": "College Teaching Of Mathematics--Lab",
+   "credits": "1",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MATH 61051": {
+   "title": "Abstract Algebra I",
+   "credits": "4",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 61052": {
+   "title": "Abstract Algebra Ii",
+   "credits": "3",
+   "prerequisites": "MATH 61051 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 61091": {
+   "title": "Seminar In Algebra",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 62041": {
+   "title": "Methods Of Applied Mathematics I",
+   "credits": "3",
+   "prerequisites": "MATH 51021 and MATH 52041 and MATH 52045 and MATH 52048 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62042": {
+   "title": "Methods Of Applied Mathematics Ii",
+   "credits": "3",
+   "prerequisites": "MATH 62041 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62051": {
+   "title": "Functions Of A Real Variable I",
+   "credits": "4",
+   "prerequisites": "MATH 42002 or MATH 52002 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62052": {
+   "title": "Functions Of A Real Variable Ii",
+   "credits": "3",
+   "prerequisites": "MATH 62051 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62151": {
+   "title": "Functions Of A Complex Variable I",
+   "credits": "4",
+   "prerequisites": "MATH 52002 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62152": {
+   "title": "Functions Of A Complex Variable Ii",
+   "credits": "3",
+   "prerequisites": "MATH 62151 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62251": {
+   "title": "Numerical Analysis I",
+   "credits": "4",
+   "prerequisites": "MATH 21001 or MATH 21002 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62252": {
+   "title": "Numerical Analysis Ii",
+   "credits": "3",
+   "prerequisites": "MATH 22005 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62261": {
+   "title": "Numerical Solution Of Ordinary Differential Equations",
+   "credits": "3",
+   "prerequisites": "MATH 32044 ; and MATH 42202 or MATH 52202 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62262": {
+   "title": "Numerical Solution Of Partial Differential Equations",
+   "credits": "3",
+   "prerequisites": "MATH 42045 or MATH 52045 ; and MATH 42202 or MATH 52202 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62263": {
+   "title": "Numerical Solution Of Large Sparse Linear Systems",
+   "credits": "3",
+   "prerequisites": "MATH 41021 or MATH 51021 ; and MATH 42202 or MATH 52202 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62264": {
+   "title": "Numerical Solution Of Nonlinear Systems",
+   "credits": "3",
+   "prerequisites": "MATH 42041 or MATH 52041 ; and MATH 42202 or MATH 52202 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 62291": {
+   "title": "Seminar In Computational And Applied Mathematics",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 62391": {
+   "title": "Seminar In Measure Theory",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 62491": {
+   "title": "Seminar In Nonlinear Analysis",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 64091": {
+   "title": "Seminar In Mathematics Education",
+   "credits": "3",
+   "prerequisites": "MATH 34001 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 66051": {
+   "title": "Introduction To Topology I",
+   "credits": "4",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 67057": {
+   "title": "Advanced Concepts Of Geometry",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 67067": {
+   "title": "Advanced Concepts Of Probability And Statistics",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 67077": {
+   "title": "Advanced Concepts Of Algebra",
+   "credits": "3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 67091": {
+   "title": "Seminar In Number Theory",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 67095": {
+   "title": "Selected Topics In Mathematics",
+   "credits": "1-4",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 67199": {
+   "title": "Thesis I",
+   "credits": "2-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MATH 67299": {
+   "title": "Thesis Ii",
+   "credits": "2",
+   "prerequisites": "MATH 67199 ; and graduate standing",
+   "attributes": ""
+  },
+  "MATH 69099": {
+   "title": "Capstone Project",
+   "credits": "2-3",
+   "prerequisites": "Graduate standing and special approval",
+   "attributes": ""
+  },
+  "MATH 70051": {
+   "title": "Probability I",
+   "credits": "4",
+   "prerequisites": "MATH 40011 or MATH 50011 ; or MATH 42002 or MATH 52002 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 70052": {
+   "title": "Probability Ii",
+   "credits": "3",
+   "prerequisites": "MATH 60051 or MATH 70051 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 70061": {
+   "title": "Mathematical Statistics I",
+   "credits": "4",
+   "prerequisites": "MATH 42002 or MATH 52002",
+   "attributes": ""
+  },
+  "MATH 70062": {
+   "title": "Mathematical Statistics Ii",
+   "credits": "3",
+   "prerequisites": "MATH 60061 or MATH 70061 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 70070": {
+   "title": "Financial Mathematics",
+   "credits": "3",
+   "prerequisites": "MATH 50051 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 70091": {
+   "title": "Seminar In Statistics And Probability",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 70095": {
+   "title": "Selected Topics In Statistics And Probability",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 70194": {
+   "title": "College Teaching Of Mathematics--Lab",
+   "credits": "1",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MATH 71001": {
+   "title": "Structure Of Rings And Algebras I",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 71002": {
+   "title": "Structure Of Rings And Algebras Ii",
+   "credits": "3",
+   "prerequisites": "MATH 71001 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 71011": {
+   "title": "Advanced Group Theory",
+   "credits": "3",
+   "prerequisites": "MATH 61051 or MATH 71051 ; and MATH 61052 or MATH 71052 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 71012": {
+   "title": "Characters Of Finite Groups",
+   "credits": "3",
+   "prerequisites": "MATH 61051 or MATH 71051 ; and MATH 61052 or MATH 71052 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 71051": {
+   "title": "Abstract Algebra I",
+   "credits": "4",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 71052": {
+   "title": "Abstract Algebra Ii",
+   "credits": "3",
+   "prerequisites": "MATH 61051 or MATH 71051 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 71091": {
+   "title": "Seminar In Algebra",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 71095": {
+   "title": "Selected Topics In Algebra",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 72001": {
+   "title": "Functional Analysis I",
+   "credits": "3",
+   "prerequisites": "MATH 72052 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72041": {
+   "title": "Methods Of Applied Mathematics I",
+   "credits": "3",
+   "prerequisites": "MATH 51021 and MATH 52041 and MATH 52045 and MATH 52048 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72042": {
+   "title": "Methods Of Applied Mathematics Ii",
+   "credits": "3",
+   "prerequisites": "MATH 62041 or MATH 72041 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72051": {
+   "title": "Functions Of A Real Variable I",
+   "credits": "4",
+   "prerequisites": "MATH 42002 or MATH 52002 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72052": {
+   "title": "Functions Of A Real Variable Ii",
+   "credits": "3",
+   "prerequisites": "MATH 62051 or MATH 72051 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72095": {
+   "title": "Selected Topics In Real Analysis",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 72151": {
+   "title": "Functions Of A Complex Variable I",
+   "credits": "4",
+   "prerequisites": "MATH 52002 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72152": {
+   "title": "Functions Of A Complex Variable Ii",
+   "credits": "3",
+   "prerequisites": "MATH 72151 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72195": {
+   "title": "Selected Topics In Complex Analysis",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 72251": {
+   "title": "Numerical Analysis I",
+   "credits": "4",
+   "prerequisites": "MATH 21001 or MATH 21002 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72252": {
+   "title": "Numerical Analysis Ii",
+   "credits": "3",
+   "prerequisites": "MATH 22005 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72261": {
+   "title": "Numerical Solution Of Ordinary Differential Equations",
+   "credits": "3",
+   "prerequisites": "MATH 32044 ; and MATH 42202 or MATH 52202 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72262": {
+   "title": "Numerical Solution Of Partial Differential Equations",
+   "credits": "3",
+   "prerequisites": "MATH 42045 or MATH 52045 ; and MATH 42202 or MATH 52202 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72263": {
+   "title": "Numerical Solution Of Large Sparse Linear Systems",
+   "credits": "3",
+   "prerequisites": "MATH 41021 or MATH 51021 ; and MATH 42202 or MATH 52202 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72264": {
+   "title": "Numerical Solution Of Nonlinear Systems",
+   "credits": "3",
+   "prerequisites": "MATH 42041 or MATH 52041 ; and MATH 42202 or MATH 52202 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 72291": {
+   "title": "Seminar In Computational And Applied Mathematics",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 72295": {
+   "title": "Selected Topics In Numerical Analysis",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 72391": {
+   "title": "Seminar In Measure Theory",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 72491": {
+   "title": "Seminar In Nonlinear Analysis",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 76051": {
+   "title": "Introduction To Topology I",
+   "credits": "4",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 76095": {
+   "title": "Selected Topics In Topology",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 77011": {
+   "title": "Algebraic Number Theory",
+   "credits": "3",
+   "prerequisites": "MATH 57011 ; and MATH 61052 or MATH 71052 ; and doctoral standing",
+   "attributes": ""
+  },
+  "MATH 77012": {
+   "title": "Analytic Number Theory",
+   "credits": "3",
+   "prerequisites": "MATH 57011 and MATH 62151 or MATH 72151",
+   "attributes": ""
+  },
+  "MATH 77091": {
+   "title": "Seminar In Number Theory",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MATH 77095": {
+   "title": "Selected Topics In Mathematics",
+   "credits": "1-3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MATH 77195": {
+   "title": "Selected Topics In Number Theory",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MGMT 24163": {
+   "title": "Principles Of Management",
+   "credits": "3",
+   "prerequisites": "None",
+   "attributes": "TAG Business"
+  },
+  "MGMT 34157": {
+   "title": "Introduction To The U.S. Healthcare System",
+   "credits": "3",
+   "prerequisites": "Sophomore standing",
+   "attributes": ""
+  },
+  "MGMT 34158": {
+   "title": "Healthcare Technology Management",
+   "credits": "3",
+   "prerequisites": "Sophomore standing",
+   "attributes": ""
+  },
+  "MGMT 34159": {
+   "title": "Managing Healthcare Organizations",
+   "credits": "3",
+   "prerequisites": "Sophomore standing",
+   "attributes": ""
+  },
+  "MGMT 34164": {
+   "title": "Organizational Mentoring",
+   "credits": "3",
+   "prerequisites": "BUS 10123 ; and minimum 2.000 overall GPA; and special approval",
+   "attributes": ""
+  },
+  "MGMT 34165": {
+   "title": "Dynamics Of Leadership",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 or BMRT 11009",
+   "attributes": ""
+  },
+  "MGMT 34175": {
+   "title": "Learning To Lead",
+   "credits": "3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MGMT 34185": {
+   "title": "Organizational Behavior",
+   "credits": "3",
+   "prerequisites": "BMRT 11009 or MGMT 24163",
+   "attributes": ""
+  },
+  "MGMT 34280": {
+   "title": "Organizational Change Management",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 or BMRT 11009 ; and MGMT 34165 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MGMT 44009": {
+   "title": "The Business Case For Sustainability",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "MGMT 44096": {
+   "title": "Individual Investigation In Management",
+   "credits": "3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MGMT 44153": {
+   "title": "Strategic Project Management",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 and UC 10162",
+   "attributes": ""
+  },
+  "MGMT 44154": {
+   "title": "Strategic Management Of Innovation",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 and UC 10162",
+   "attributes": ""
+  },
+  "MGMT 44163": {
+   "title": "Global Business Management (Wic)",
+   "credits": "3",
+   "prerequisites": "MGMT 24163",
+   "attributes": "Writing Intensive Course"
+  },
+  "MGMT 44189": {
+   "title": "International Management Experience (Elr)",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 with a minimum C grade; and minimum 2.000 overall GPA; and sophomore standing; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MGMT 44191": {
+   "title": "Senior Research Seminar In Management",
+   "credits": "3",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MGMT 44192": {
+   "title": "Internship In Management (Elr)",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 with minimum C grade; and minimum 2.000 overall GPA; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MGMT 44285": {
+   "title": "Strategic Management",
+   "credits": "3",
+   "prerequisites": "ACCT 23021 and MKTG 25010 and MGMT 24163 and BA 34060 and FIN 26074 and FIN 36053 ; and minimum 2.000 overall GPA; and major within the Ambassador Crawford College of Business and Entrepreneurship; and senior standing",
+   "attributes": ""
+  },
+  "MGMT 44299": {
+   "title": "Management Capstone (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "ACCT 23021 and FIN 26074 and FIN 36053 and MGMT 24163 and BA 34060 and MKTG 25010 ; and minimum 2.000 overall GPA; and declared General Business major; and senior standing",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MGMT 44392": {
+   "title": "Business Consulting And Practicum (Elr)",
+   "credits": "3",
+   "prerequisites": "MGMT 24163 ; and minimum 2.000 overall GPA; and senior standing",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MGMT 44395": {
+   "title": "Special Topics In Management",
+   "credits": "3",
+   "prerequisites": "Minimum 2.000 overall GPA; and junior standing",
+   "attributes": ""
+  },
+  "MGMT 54009": {
+   "title": "The Business Case For Sustainability",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64050": {
+   "title": "Essentials Of Business Management",
+   "credits": "3",
+   "prerequisites": "Non-ambassador crawford college of business and entrepreneurship majors; and graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64158": {
+   "title": "Leadership",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64160": {
+   "title": "Leadership And Organizational Change",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64184": {
+   "title": "International Business",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64270": {
+   "title": "Organizational Analysis And Design",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64275": {
+   "title": "Global Strategic Management",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MGMT 64399": {
+   "title": "Business Strategy",
+   "credits": "3",
+   "prerequisites": "18 hours of graduate coursework; and admission to MBA or MSA program; and graduate standing",
+   "attributes": ""
+  },
+  "MGMT 68051": {
+   "title": "Business Professional Development I",
+   "credits": "1",
+   "prerequisites": "Admission to MBA program; and special approval",
+   "attributes": ""
+  },
+  "MGMT 68052": {
+   "title": "Business Professional Development Ii",
+   "credits": "1",
+   "prerequisites": "Graduate standing; and special approval",
+   "attributes": ""
+  },
+  "MGMT 74160": {
+   "title": "Leadership And Organizational Change",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MGMT 74185": {
+   "title": "Business Strategy",
+   "credits": "3",
+   "prerequisites": "Doctoral approval; and special approval",
+   "attributes": ""
+  },
+  "MGMT 74270": {
+   "title": "Organizational Analysis",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MGMT 84112": {
+   "title": "Research Methodology",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MGMT 84262": {
+   "title": "Theory Of The Firm",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MGMT 84275": {
+   "title": "Theoretical And Empirical Global Strategy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MGMT 84277": {
+   "title": "Organizational Behavior And Theory",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MGMT 84285": {
+   "title": "Technology And Innovation Strategy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MGMT 84291": {
+   "title": "Seminar In Management Systems",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval of instructor",
+   "attributes": ""
+  },
+  "MKTG 25010": {
+   "title": "Principles Of Marketing",
+   "credits": "3",
+   "prerequisites": "ECON 22060",
+   "attributes": "TAG Business"
+  },
+  "MKTG 35030": {
+   "title": "Marketing Applications",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 with a minimum C grade; and minimum 2.000 overall GPA; and marketing major",
+   "attributes": ""
+  },
+  "MKTG 35035": {
+   "title": "Consumer Behavior",
+   "credits": "3",
+   "prerequisites": "MKTG 25010",
+   "attributes": ""
+  },
+  "MKTG 35046": {
+   "title": "Professional Selling",
+   "credits": "3",
+   "prerequisites": "BMRT 21050 or MKTG 25010 or MKTG 35035",
+   "attributes": ""
+  },
+  "MKTG 35056": {
+   "title": "Social Media Marketing",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and minimum GPA 2.000; and junior standing",
+   "attributes": ""
+  },
+  "MKTG 35061": {
+   "title": "Marketing Analytics",
+   "credits": "3",
+   "prerequisites": "MATH 10041 or BA 24056 ; and a marketing major or entrepreneurship major",
+   "attributes": ""
+  },
+  "MKTG 45020": {
+   "title": "Competitive Market Analysis",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MKTG 45023": {
+   "title": "Customer Analysis",
+   "credits": "3",
+   "prerequisites": "BA 24056 and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MKTG 45045": {
+   "title": "Advertising And Promotion Management",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 or BMRT 21050",
+   "attributes": ""
+  },
+  "MKTG 45047": {
+   "title": "Advanced Professional Selling",
+   "credits": "3",
+   "prerequisites": "MKTG 35046 or MKTG 45052 or ENTR 37045 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MKTG 45048": {
+   "title": "Competitive Sales Skills Development",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "MKTG 45049": {
+   "title": "Sales Force Leadership",
+   "credits": "3",
+   "prerequisites": "ENTR 37045 or MKTG 35046",
+   "attributes": ""
+  },
+  "MKTG 45051": {
+   "title": "Digital Marketing",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and minimum GPA 2.000; and junior standing",
+   "attributes": ""
+  },
+  "MKTG 45052": {
+   "title": "Sales And Sales Management",
+   "credits": "3",
+   "prerequisites": "MKTG 35046",
+   "attributes": ""
+  },
+  "MKTG 45053": {
+   "title": "Marketing Research",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and MATH 10041 or BA 24056 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MKTG 45060": {
+   "title": "International Marketing",
+   "credits": "3",
+   "prerequisites": "BMRT 21050 or MKTG 25010 or MKTG 35035",
+   "attributes": ""
+  },
+  "MKTG 45082": {
+   "title": "Services Marketing",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MKTG 45084": {
+   "title": "Marketing Policies And Strategies (Elr) (Wic)",
+   "credits": "3",
+   "prerequisites": "MKTG 35030 with a minimum C grade; and minimum 2.000 overall GPA; and marketing major; and senior standing",
+   "attributes": "Experiential Learning Requirement, Writing Intensive Course"
+  },
+  "MKTG 45091": {
+   "title": "Marketing Seminar",
+   "credits": "1-4",
+   "prerequisites": "MKTG 25010 or BMRT 21050 or MKTG 35035 ; and minimum 2.000 overall GPA",
+   "attributes": ""
+  },
+  "MKTG 45095": {
+   "title": "Special Topics In Marketing",
+   "credits": "1-4",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "MKTG 45096": {
+   "title": "Individual Investigation In Marketing",
+   "credits": "1-3",
+   "prerequisites": "Marketing major; and senior standing; and special approval",
+   "attributes": ""
+  },
+  "MKTG 45189": {
+   "title": "International Experience In Marketing (Elr)",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MKTG 45192": {
+   "title": "Sales Internship (Elr)",
+   "credits": "3",
+   "prerequisites": "MKTG 35046 or MKTG 45052 or ENTR 37045 ; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MKTG 45292": {
+   "title": "Marketing Internship (Elr)",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 or BMRT 21050 or MKTG 35035 ; and special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "MKTG 55045": {
+   "title": "Advertising And Promotion Management",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 or BMRT 21050 ; and graduate standing",
+   "attributes": ""
+  },
+  "MKTG 55051": {
+   "title": "Digital Marketing",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and minimum GPA 2.000; and graduate standing",
+   "attributes": ""
+  },
+  "MKTG 55053": {
+   "title": "Marketing Research",
+   "credits": "3",
+   "prerequisites": "MKTG 25010 ; and MATH 10041 or BA 24056 ; and minimum 2.000 overall GPA; and graduate standing",
+   "attributes": ""
+  },
+  "MKTG 55060": {
+   "title": "International Marketing",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MKTG 65051": {
+   "title": "Marketing Management",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "MKTG 75050": {
+   "title": "Modern Entrepreneurial Management",
+   "credits": "3",
+   "prerequisites": "Doctoral standing; and special approval",
+   "attributes": ""
+  },
+  "MKTG 85060": {
+   "title": "Marketing Strategy",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MKTG 85064": {
+   "title": "Buyer Behavior",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MKTG 85066": {
+   "title": "Marketing Theory",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MKTG 85074": {
+   "title": "Consumer Psychology",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MKTG 85098": {
+   "title": "Research In Marketing",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "MKTG 85191": {
+   "title": "Seminar In Marketing",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 10001": {
+   "title": "Flashes 101",
+   "credits": "1",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 10002": {
+   "title": "Adult Student Orientation",
+   "credits": "1",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 10095": {
+   "title": "Special Topics In University College",
+   "credits": "1-3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 10096": {
+   "title": "Individual Investigation",
+   "credits": "1-6",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 10162": {
+   "title": "Introduction To Professional Development",
+   "credits": "1",
+   "prerequisites": "Ambassador Crawford College of Business and Entrepreneurship major or College of Applied and Technical Studies major",
+   "attributes": ""
+  },
+  "UC 10192": {
+   "title": "Experiential Learning Plus-1 Credit (Elr)",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "UC 20007": {
+   "title": "Life Beyond Ksu",
+   "credits": "1",
+   "prerequisites": "Junior or senior standing",
+   "attributes": ""
+  },
+  "UC 20010": {
+   "title": "Career Navigation: Constructing Possibilities",
+   "credits": "2",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20011": {
+   "title": "Career Confirmation",
+   "credits": "1",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20095": {
+   "title": "Special Topics In University College",
+   "credits": "1-3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20193": {
+   "title": "Variable Title Workshop In University College",
+   "credits": "1-3",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20201": {
+   "title": "Peer Success Academy",
+   "credits": "2",
+   "prerequisites": "UC 10001",
+   "attributes": ""
+  },
+  "UC 20203": {
+   "title": "Theory And Practice Of Peer Tutoring",
+   "credits": "1",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20250": {
+   "title": "Collegiate Leadership Competition",
+   "credits": "2",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20260": {
+   "title": "(R)Evolution Leadership",
+   "credits": "1",
+   "prerequisites": "None",
+   "attributes": ""
+  },
+  "UC 20292": {
+   "title": "Experiential Learning Plus-1 Credit (Elr)",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "UC 30202": {
+   "title": "Flashes 101: Peer Success Mentor Seminar",
+   "credits": "2",
+   "prerequisites": "UC 20201",
+   "attributes": ""
+  },
+  "UC 30392": {
+   "title": "Experiential Learning Plus-1 Credit (Elr)",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "UC 31000": {
+   "title": "Mcnair Research Methods I",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "UC 31001": {
+   "title": "Mcnair Research Methods Ii",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "UC 40010": {
+   "title": "Mcnair Scholars Seminar I",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "UC 40201": {
+   "title": "Peer Success Trainer Seminar",
+   "credits": "3",
+   "prerequisites": "UC 30202",
+   "attributes": ""
+  },
+  "UC 40202": {
+   "title": "Flashes 101: Peer Success Coach Seminar",
+   "credits": "3",
+   "prerequisites": "UC 30202",
+   "attributes": ""
+  },
+  "UC 40492": {
+   "title": "Experiential Learning Plus-1 Credit (Elr)",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": "Experiential Learning Requirement"
+  },
+  "UC 41010": {
+   "title": "Mcnair Scholars Seminar Ii",
+   "credits": "1",
+   "prerequisites": "Special approval",
+   "attributes": ""
+  },
+  "UC 60098": {
+   "title": "Research",
+   "credits": "1-6",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 60100": {
+   "title": "Applications In Design Thinking And Innovation",
+   "credits": "3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 61001": {
+   "title": "Workshop In College Teaching",
+   "credits": "1",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 61094": {
+   "title": "College Teaching",
+   "credits": "2",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 61095": {
+   "title": "Special Topics",
+   "credits": "1-4",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 61096": {
+   "title": "Individual Investigation",
+   "credits": "1-3",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 61195": {
+   "title": "Special Topics Seminar",
+   "credits": "1-4",
+   "prerequisites": "Graduate standing",
+   "attributes": ""
+  },
+  "UC 71001": {
+   "title": "Workshop In College Teaching",
+   "credits": "1",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 71094": {
+   "title": "College Teaching",
+   "credits": "2",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 80098": {
+   "title": "Research",
+   "credits": "1-6",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 80100": {
+   "title": "Applications In Design Thinking And Innovation",
+   "credits": "3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 81095": {
+   "title": "Special Topics",
+   "credits": "1-4",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 81096": {
+   "title": "Individual Investigation",
+   "credits": "1-3",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  },
+  "UC 81195": {
+   "title": "Special Topics Seminar",
+   "credits": "1-4",
+   "prerequisites": "Doctoral standing",
+   "attributes": ""
+  }
+ }
+}

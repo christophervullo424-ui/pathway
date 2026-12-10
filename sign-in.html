@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign in · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/sign-in.js"></script>
+  </head>
+  <body data-page="sign-in">
+    <div class="ring-deco signin-ring" aria-hidden="true"></div>
+    <header class="wrap public-header" style="position: relative">
+      <a href="index.html" aria-label="PATHWAY home"><span data-logo data-size="24"></span></a>
+      <a href="index.html" class="back-link"><i data-icon="arrow-left" class="icon-sm"></i>Back</a>
+    </header>
+    <main class="wrap signin-main">
+      <div class="signin-inner">
+        <div class="signin-intro">
+          <h1>Welcome to PATHWAY<span class="dot">.</span></h1>
+          <p>Enter your Kent State email, then choose how you’d like to continue. Everything you do is saved only in this browser.</p>
+        </div>
+
+        <div class="email-box">
+          <label for="email" class="field-label">Kent State email</label>
+          <input id="email" class="input" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="jdoe12@kent.edu" aria-describedby="email-hint" />
+          <p id="email-error" class="field-error" role="alert" hidden></p>
+          <p id="email-hint" class="field-hint">Students, advisors and staff all sign in with their @kent.edu address. Any Kent email can start a student plan; advisors and admins must be registered by an admin. There’s no password in this demo.</p>
+        </div>
+
+        <div class="role-cards">
+          <section class="role-card is-main" aria-labelledby="student-card">
+            <span class="tile-icon is-solid-yellow"><i data-icon="graduation-cap" class="icon-xl"></i></span>
+            <h2 id="student-card">I’m a student</h2>
+            <div id="student-new" class="role-card-body">
+              <p>Set up your major and history in three short steps, or look around with a sample student first.</p>
+              <button type="button" class="demo-fill" data-fill="cvullo@kent.edu">Demo student: <strong>cvullo@kent.edu</strong></button>
+              <div class="actions">
+                <button type="button" class="btn btn-primary btn-full" id="new-plan">Start a new plan</button>
+                <button type="button" class="btn btn-secondary btn-full" id="sample">Explore a sample student</button>
+              </div>
+            </div>
+            <div id="student-back" class="role-card-body" hidden>
+              <p><strong id="plan-owner"></strong>’s plan is saved in this browser.</p>
+              <button type="button" class="demo-fill" data-fill="cvullo@kent.edu">Demo student: <strong>cvullo@kent.edu</strong></button>
+              <div class="actions">
+                <button type="button" class="btn btn-primary btn-full" id="continue">Continue</button>
+                <button type="button" class="btn btn-quiet btn-full" id="replace">Start a new plan</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="role-card" aria-labelledby="advisor-card">
+            <span class="tile-icon"><i data-icon="users" class="icon-xl"></i></span>
+            <h2 id="advisor-card">Advisor <small>(guest)</small></h2>
+            <p>Review your assigned students’ roadmaps, comment on courses and approve plans.</p>
+            <button type="button" class="demo-fill" data-fill="jhayes@kent.edu">Demo advisor: <strong>jhayes@kent.edu</strong></button>
+            <button type="button" class="btn btn-secondary btn-full" style="margin-top: 12px" data-open-role="advisor">Open advisor workspace</button>
+          </section>
+
+          <section class="role-card" aria-labelledby="admin-card">
+            <span class="tile-icon is-blue"><i data-icon="book-marked" class="icon-xl"></i></span>
+            <h2 id="admin-card">Catalog admin <small>(guest)</small></h2>
+            <p>Edit and import courses, manage users and roles, and publish changes to student plans.</p>
+            <button type="button" class="demo-fill" data-fill="akim@kent.edu">Demo admin: <strong>akim@kent.edu</strong></button>
+            <button type="button" class="btn btn-secondary btn-full" style="margin-top: 12px" data-open-role="admin">Open admin workspace</button>
+          </section>
+        </div>
+
+        <div class="signin-foot">
+          <p><i data-icon="hard-drive" class="icon-sm"></i>Saved only in this browser. Nothing is sent anywhere.</p>
+          <p data-disclaimer></p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

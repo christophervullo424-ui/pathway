@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Insights · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/insights.js"></script>
+  </head>
+  <body data-page="insights">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Advising</p>
+            <h1 class="page-title">Insights<span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Patterns across all your advisees: which majors students switch between, the courses they choose most, the minors they’re interested in, and who’s at risk of missing their graduation goal.</p>
+          </div>
+          <div class="page-actions insights-filter">
+            <label for="major-filter" class="field-label">Major</label>
+            <select id="major-filter" class="select"></select>
+          </div>
+        </header>
+
+        <div class="stat-grid" style="margin-top: 0" id="stats"></div>
+
+        <div class="grid-split is-even">
+          <section class="card card-pad" aria-labelledby="changes-h">
+            <p class="eyebrow">Common major changes</p>
+            <h2 id="changes-h" class="card-title mt-1">Where students switch</h2>
+            <p class="small muted mt-1" id="changes-note"></p>
+            <div id="changes"></div>
+          </section>
+
+          <section class="card card-pad" aria-labelledby="goals-h">
+            <p class="eyebrow">Graduation goals</p>
+            <h2 id="goals-h" class="card-title mt-1">Who’s on track</h2>
+            <p class="small muted mt-1">Students who set a target graduation term, compared with when their plan finishes.</p>
+            <div id="goal-list"></div>
+          </section>
+        </div>
+
+        <section class="card card-pad" aria-labelledby="courses-h">
+          <div class="spread" style="align-items: flex-end">
+            <div>
+              <p class="eyebrow">Frequently selected courses</p>
+              <h2 id="courses-h" class="card-title mt-1">What students choose</h2>
+              <p class="small muted mt-1">Electives, Kent Core and general electives students picked themselves, counted once per student. Required courses are left out, since everyone takes them.</p>
+            </div>
+            <div class="row" style="--gap: 8px" id="course-kinds"></div>
+          </div>
+          <div id="courses"></div>
+        </section>
+
+        <section class="card card-pad" aria-labelledby="minors-h">
+          <p class="eyebrow">Minors and second interests</p>
+          <h2 id="minors-h" class="card-title mt-1">What students want to pair with their major</h2>
+          <div id="minors"></div>
+        </section>
+
+        <p class="tiny muted">Built from your advisees’ plans, including the fictional sample students and your own plan from the student workspace.</p>
+      </div>
+    </main>
+  </body>
+</html>

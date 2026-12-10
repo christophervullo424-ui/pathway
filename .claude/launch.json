@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pathway",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": ["/Users/chris.vullo26/Documents/pathway/tools/serve.mjs", "8000"],
+      "port": 8000
+    }
+  ]
+}

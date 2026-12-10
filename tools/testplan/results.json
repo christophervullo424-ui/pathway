@@ -1,0 +1,631 @@
+{
+  "ranAt": "2026-12-07T02:30:38.891Z",
+  "pass": 104,
+  "failed": 0,
+  "results": [
+    {
+      "id": "TC-UC01-001",
+      "uc": "UC-01",
+      "ok": true,
+      "actual": "Signed in; session email taylor.smith@kent.edu."
+    },
+    {
+      "id": "TC-UC01-002",
+      "uc": "UC-01",
+      "ok": true,
+      "actual": "Refused: “Use your Kent State email, ending in @kent.edu.”"
+    },
+    {
+      "id": "TC-UC01-003",
+      "uc": "UC-01",
+      "ok": true,
+      "actual": "All 4 refused (e.g. “An email address can’t contain spaces.”)."
+    },
+    {
+      "id": "TC-UC01-004",
+      "uc": "UC-01",
+      "ok": true,
+      "actual": "Refused: “taylor.smith@kent.edu is registered as a student. Open the student workspace, or ask a catalog admin to change your role.”"
+    },
+    {
+      "id": "TC-UC01-005",
+      "uc": "UC-01",
+      "ok": true,
+      "actual": "Refused: “newperson1@kent.edu isn’t registered as an advisor. A catalog admin has to add you first. For the demo, use jhayes@kent.edu.”"
+    },
+    {
+      "id": "TC-UC02-001",
+      "uc": "UC-02",
+      "ok": true,
+      "actual": "Session cleared (signed out)."
+    },
+    {
+      "id": "TC-UC02-002",
+      "uc": "UC-02",
+      "ok": true,
+      "actual": "Plan for Taylor still present after signing back in."
+    },
+    {
+      "id": "TC-UC02-003",
+      "uc": "UC-02",
+      "ok": true,
+      "actual": "Tab 2 still signed in as student."
+    },
+    {
+      "id": "TC-UC03-001",
+      "uc": "UC-03",
+      "ok": true,
+      "actual": "Plan created: Taylor, Marketing, 2 semester(s)."
+    },
+    {
+      "id": "TC-UC03-002",
+      "uc": "UC-03",
+      "ok": true,
+      "actual": "ECON 22060 completed, grade B."
+    },
+    {
+      "id": "TC-UC03-003",
+      "uc": "UC-03",
+      "ok": true,
+      "actual": "Refused: “Enter your first name.”"
+    },
+    {
+      "id": "TC-UC03-004",
+      "uc": "UC-03",
+      "ok": true,
+      "actual": "Refused: “Choose one of the six majors.”"
+    },
+    {
+      "id": "TC-UC04-001",
+      "uc": "UC-04",
+      "ok": true,
+      "actual": "16 of 120 credits completed → 13%."
+    },
+    {
+      "id": "TC-UC04-002",
+      "uc": "UC-04",
+      "ok": true,
+      "actual": "Mapped 23% → 26%; earned stays 13%."
+    },
+    {
+      "id": "TC-UC04-003",
+      "uc": "UC-04",
+      "ok": true,
+      "actual": "Upper-division 0 / 39."
+    },
+    {
+      "id": "TC-UC05-001",
+      "uc": "UC-05",
+      "ok": true,
+      "actual": "12 requirements listed (University requirements, Kent Core Composition, Kent Core Mathematics and Critical Reasoning, …)."
+    },
+    {
+      "id": "TC-UC05-002",
+      "uc": "UC-05",
+      "ok": true,
+      "actual": "Counted under: Kent Core Social Sciences; Kent Core total; Business foundation."
+    },
+    {
+      "id": "TC-UC05-003",
+      "uc": "UC-05",
+      "ok": true,
+      "actual": "ACCT 23020 status: retake."
+    },
+    {
+      "id": "TC-UC06-001",
+      "uc": "UC-06",
+      "ok": true,
+      "actual": "Found: ACCT 23020."
+    },
+    {
+      "id": "TC-UC06-002",
+      "uc": "UC-06",
+      "ok": true,
+      "actual": "11 courses matched."
+    },
+    {
+      "id": "TC-UC06-003",
+      "uc": "UC-06",
+      "ok": true,
+      "actual": "0 courses matched."
+    },
+    {
+      "id": "TC-UC06-004",
+      "uc": "UC-06",
+      "ok": true,
+      "actual": "Prerequisites: MKTG 25010 (C or better); Marketing majors only; A 2.000 overall GPA."
+    },
+    {
+      "id": "TC-UC07-001",
+      "uc": "UC-07",
+      "ok": true,
+      "actual": "MKTG 25010 planned in 2027-spring."
+    },
+    {
+      "id": "TC-UC07-002",
+      "uc": "UC-07",
+      "ok": true,
+      "actual": "Refused at 21 credits: “That would put Spring 2027 at 24 credits. Kent needs a dean’s approval above 21, so PATHWAY stops there. Move a course to another semester first.”"
+    },
+    {
+      "id": "TC-UC07-003",
+      "uc": "UC-07",
+      "ok": true,
+      "actual": "Refused: “MKTG 35030 needs MKTG 25010 (C or better) first. Plan it in a semester before Spring 2027, or record it as completed, then add MKTG 35030.” Accepted once MKTG 25010 was planned a semester earlier."
+    },
+    {
+      "id": "TC-UC07-004",
+      "uc": "UC-07",
+      "ok": true,
+      "actual": "Unread: “Taylor added MKTG 25010 to Spring 2027”."
+    },
+    {
+      "id": "TC-UC07-005",
+      "uc": "UC-07",
+      "ok": true,
+      "actual": "Refused: “FAKE 99999 isn’t in the catalog.”"
+    },
+    {
+      "id": "TC-UC07-006",
+      "uc": "UC-07",
+      "ok": true,
+      "actual": "Advisor tab, no reload: unread “Taylor added MKTG 25010 to Spring 2027”; MKTG 25010 on Taylor’s roadmap."
+    },
+    {
+      "id": "TC-UC08-001",
+      "uc": "UC-08",
+      "ok": true,
+      "actual": "Moved to 2027-fall."
+    },
+    {
+      "id": "TC-UC08-002",
+      "uc": "UC-08",
+      "ok": true,
+      "actual": "Refused: “That would put Spring 2027 at 24 credits. Kent needs a dean’s approval above 21, so PATHWAY stops there. Move a course to another semester first.”"
+    },
+    {
+      "id": "TC-UC08-003",
+      "uc": "UC-08",
+      "ok": true,
+      "actual": "Dropped; notification: “Taylor dropped MKTG 25010 from Spring 2027”."
+    },
+    {
+      "id": "TC-UC08-004",
+      "uc": "UC-08",
+      "ok": true,
+      "actual": "Notifications unchanged (1)."
+    },
+    {
+      "id": "TC-UC09-001",
+      "uc": "UC-09",
+      "ok": true,
+      "actual": "ECON 22060: completed, grade B."
+    },
+    {
+      "id": "TC-UC09-002",
+      "uc": "UC-09",
+      "ok": true,
+      "actual": "Completed credits stay 3."
+    },
+    {
+      "id": "TC-UC09-003",
+      "uc": "UC-09",
+      "ok": true,
+      "actual": "One record, now planned (retake)."
+    },
+    {
+      "id": "TC-UC09-004",
+      "uc": "UC-09",
+      "ok": true,
+      "actual": "Removed from the plan."
+    },
+    {
+      "id": "TC-UC10-001",
+      "uc": "UC-10",
+      "ok": true,
+      "actual": "8 terms, 117 credits, nothing left to plan."
+    },
+    {
+      "id": "TC-UC10-002",
+      "uc": "UC-10",
+      "ok": true,
+      "actual": "Largest term: 18 credits."
+    },
+    {
+      "id": "TC-UC10-003",
+      "uc": "UC-10",
+      "ok": true,
+      "actual": "6 courses saved; “Taylor generated a route: added 6 courses”."
+    },
+    {
+      "id": "TC-UC11-001",
+      "uc": "UC-11",
+      "ok": true,
+      "actual": "10 carry over, 7 new requirements, 19% met."
+    },
+    {
+      "id": "TC-UC11-002",
+      "uc": "UC-11",
+      "ok": true,
+      "actual": "Major finance; MKTG 25010 kept (2 courses in the plan)."
+    },
+    {
+      "id": "TC-UC11-003",
+      "uc": "UC-11",
+      "ok": true,
+      "actual": "Recorded: marketing → finance."
+    },
+    {
+      "id": "TC-UC12-001",
+      "uc": "UC-12",
+      "ok": true,
+      "actual": "Saved; “Taylor updated their goals: graduate in Spring 2030; minor or second interest: Entrepreneurship”."
+    },
+    {
+      "id": "TC-UC12-002",
+      "uc": "UC-12",
+      "ok": true,
+      "actual": "Late by 6 terms: “The plan reaches graduation in Spring 2030, 6 terms after the Spring 2027 goal.”"
+    },
+    {
+      "id": "TC-UC12-003",
+      "uc": "UC-12",
+      "ok": true,
+      "actual": "1 notification total."
+    },
+    {
+      "id": "TC-UC13-001",
+      "uc": "UC-13",
+      "ok": true,
+      "actual": "Plan, messages and activity cleared."
+    },
+    {
+      "id": "TC-UC13-002",
+      "uc": "UC-13",
+      "ok": true,
+      "actual": "Signed in as tsmith12@kent.edu; 148 courses."
+    },
+    {
+      "id": "TC-UC13-003",
+      "uc": "UC-13",
+      "ok": true,
+      "actual": "No plan → student pages send the user to setup."
+    },
+    {
+      "id": "TC-UC14-001",
+      "uc": "UC-14",
+      "ok": true,
+      "actual": "Unread: “Taylor sent you a message: “Can we meet this week?””."
+    },
+    {
+      "id": "TC-UC14-002",
+      "uc": "UC-14",
+      "ok": true,
+      "actual": "No message stored."
+    },
+    {
+      "id": "TC-UC14-003",
+      "uc": "UC-14",
+      "ok": true,
+      "actual": "Stored as plain text: <img src=x onerror=alert(1)>"
+    },
+    {
+      "id": "TC-UC14-004",
+      "uc": "UC-14",
+      "ok": true,
+      "actual": "Stored length 1000."
+    },
+    {
+      "id": "TC-UC14-005",
+      "uc": "UC-14",
+      "ok": true,
+      "actual": "Advisor tab, no reload: “Can we meet this week?” from Taylor; unread message notification."
+    },
+    {
+      "id": "TC-UC14-006",
+      "uc": "UC-14",
+      "ok": true,
+      "actual": "Student tab, no reload: “Yes, Thursday at 2.” from Jordan Hayes."
+    },
+    {
+      "id": "TC-UC15-001",
+      "uc": "UC-15",
+      "ok": true,
+      "actual": "Status: needs-review."
+    },
+    {
+      "id": "TC-UC15-002",
+      "uc": "UC-15",
+      "ok": true,
+      "actual": "“Taylor submitted their plan for review with a note: “Is this load okay?””"
+    },
+    {
+      "id": "TC-UC15-003",
+      "uc": "UC-15",
+      "ok": true,
+      "actual": "Listed: Taylor, needs-review."
+    },
+    {
+      "id": "TC-UC16-001",
+      "uc": "UC-16",
+      "ok": true,
+      "actual": "12 assigned students listed."
+    },
+    {
+      "id": "TC-UC16-002",
+      "uc": "UC-16",
+      "ok": true,
+      "actual": "0 students for Dr. Reyes."
+    },
+    {
+      "id": "TC-UC16-003",
+      "uc": "UC-16",
+      "ok": true,
+      "actual": "Order starts: needs-review, needs-review, needs-review, needs-review…"
+    },
+    {
+      "id": "TC-UC16-004",
+      "uc": "UC-16",
+      "ok": true,
+      "actual": "CSV: 13 lines (header + 12)."
+    },
+    {
+      "id": "TC-UC17-001",
+      "uc": "UC-17",
+      "ok": true,
+      "actual": "“Taylor sent you a message: “Hello”” / “Taylor added MKTG 25010 to Spring 2027”"
+    },
+    {
+      "id": "TC-UC17-002",
+      "uc": "UC-17",
+      "ok": true,
+      "actual": "All notifications read."
+    },
+    {
+      "id": "TC-UC17-003",
+      "uc": "UC-17",
+      "ok": true,
+      "actual": "Hayes: not assigned; Reyes: assigned."
+    },
+    {
+      "id": "TC-UC17-004",
+      "uc": "UC-17",
+      "ok": true,
+      "actual": "Bell 0 → 2: “Taylor sent you a message: “Is this okay?”” / “Taylor added MKTG 25010 to Spring 2027”."
+    },
+    {
+      "id": "TC-UC18-001",
+      "uc": "UC-18",
+      "ok": true,
+      "actual": "Ethan Brooks: 8 semesters, 1 flag(s)."
+    },
+    {
+      "id": "TC-UC18-002",
+      "uc": "UC-18",
+      "ok": true,
+      "actual": "Ava Martinez is not in Jordan Hayes’s list → page shows “We couldn’t find that student.”"
+    },
+    {
+      "id": "TC-UC18-003",
+      "uc": "UC-18",
+      "ok": true,
+      "actual": "12 requirements in the checklist."
+    },
+    {
+      "id": "TC-UC18-004",
+      "uc": "UC-18",
+      "ok": true,
+      "actual": "Advisor tab, no reload: MKTG 25010 planned in 2027-spring; change listed."
+    },
+    {
+      "id": "TC-UC19-001",
+      "uc": "UC-19",
+      "ok": true,
+      "actual": "Student sees: “Let’s meet Thursday.” — Jordan Hayes."
+    },
+    {
+      "id": "TC-UC19-002",
+      "uc": "UC-19",
+      "ok": true,
+      "actual": "Tagged: About FIN 26074."
+    },
+    {
+      "id": "TC-UC19-003",
+      "uc": "UC-19",
+      "ok": true,
+      "actual": "No comment stored."
+    },
+    {
+      "id": "TC-UC20-001",
+      "uc": "UC-20",
+      "ok": true,
+      "actual": "Refused: “Add a comment that explains the change before requesting changes.”"
+    },
+    {
+      "id": "TC-UC20-002",
+      "uc": "UC-20",
+      "ok": true,
+      "actual": "Student’s status: changes-requested."
+    },
+    {
+      "id": "TC-UC20-003",
+      "uc": "UC-20",
+      "ok": true,
+      "actual": "Status not-submitted → the button is disabled on the page."
+    },
+    {
+      "id": "TC-UC21-001",
+      "uc": "UC-21",
+      "ok": true,
+      "actual": "Status: approved."
+    },
+    {
+      "id": "TC-UC21-002",
+      "uc": "UC-21",
+      "ok": true,
+      "actual": "Review is stale → “Changed since approval”."
+    },
+    {
+      "id": "TC-UC21-003",
+      "uc": "UC-21",
+      "ok": true,
+      "actual": "Ethan Brooks after reload: approved."
+    },
+    {
+      "id": "TC-UC22-001",
+      "uc": "UC-22",
+      "ok": true,
+      "actual": "accounting → finance: 2; general-business → marketing: 2"
+    },
+    {
+      "id": "TC-UC22-002",
+      "uc": "UC-22",
+      "ok": true,
+      "actual": "Top: ESCI 11040 (12), MGMT 34165 (10), MGMT 34185 (10)."
+    },
+    {
+      "id": "TC-UC22-003",
+      "uc": "UC-22",
+      "ok": true,
+      "actual": "Late: Marcus Bell, Ava Martinez."
+    },
+    {
+      "id": "TC-UC22-004",
+      "uc": "UC-22",
+      "ok": true,
+      "actual": "Entrepreneurship: 3 students."
+    },
+    {
+      "id": "TC-UC23-001",
+      "uc": "UC-23",
+      "ok": true,
+      "actual": "Added; audit: Added user jlee2@kent.edu by Alex Kim."
+    },
+    {
+      "id": "TC-UC23-002",
+      "uc": "UC-23",
+      "ok": true,
+      "actual": "Refused: “Use your Kent State email, ending in @kent.edu.”"
+    },
+    {
+      "id": "TC-UC23-003",
+      "uc": "UC-23",
+      "ok": true,
+      "actual": "Refused: “Jordan Hayes still advises 12 students. Assign them to another advisor first.”"
+    },
+    {
+      "id": "TC-UC23-004",
+      "uc": "UC-23",
+      "ok": true,
+      "actual": "Refused: “You can’t change your own role. Ask another catalog admin.”"
+    },
+    {
+      "id": "TC-UC23-005",
+      "uc": "UC-23",
+      "ok": true,
+      "actual": "Saved; audit: Ava Martinez → Dr. Dana Reyes."
+    },
+    {
+      "id": "TC-UC24-001",
+      "uc": "UC-24",
+      "ok": true,
+      "actual": "Draft saved (1 unpublished); live course unchanged."
+    },
+    {
+      "id": "TC-UC24-002",
+      "uc": "UC-24",
+      "ok": true,
+      "actual": "Refused: “That course has missing or invalid details.”"
+    },
+    {
+      "id": "TC-UC24-003",
+      "uc": "UC-24",
+      "ok": true,
+      "actual": "Loop detected: MKTG 25010 needs MKTG 35035 needs MKTG 25010."
+    },
+    {
+      "id": "TC-UC24-004",
+      "uc": "UC-24",
+      "ok": true,
+      "actual": "0 unpublished changes."
+    },
+    {
+      "id": "TC-UC25-001",
+      "uc": "UC-25",
+      "ok": true,
+      "actual": "2 clean rows: MKTG 45099, BUS 20001."
+    },
+    {
+      "id": "TC-UC25-002",
+      "uc": "UC-25",
+      "ok": true,
+      "actual": "1 clean, 3 refused: line 3: Credits must be a whole number from 1 to 6 (got “9”). | line 4: FAKE 10000 isn’t in the catalog. | line 5: “hello” isn’t a course code like MKTG 45099."
+    },
+    {
+      "id": "TC-UC25-003",
+      "uc": "UC-25",
+      "ok": true,
+      "actual": "2 drafts: MKTG 45099, BUS 20001."
+    },
+    {
+      "id": "TC-UC25-004",
+      "uc": "UC-25",
+      "ok": true,
+      "actual": "Refused: “The header row is missing code, title, credits. Download the template to see the expected columns.”"
+    },
+    {
+      "id": "TC-UC26-001",
+      "uc": "UC-26",
+      "ok": true,
+      "actual": "Title live in the catalog; 0 drafts left."
+    },
+    {
+      "id": "TC-UC26-002",
+      "uc": "UC-26",
+      "ok": true,
+      "actual": "Audit: Updated course — Changed class standing to junior."
+    },
+    {
+      "id": "TC-UC26-003",
+      "uc": "UC-26",
+      "ok": true,
+      "actual": "Still in plan; audit: Hid course."
+    },
+    {
+      "id": "TC-UC27-001",
+      "uc": "UC-27",
+      "ok": true,
+      "actual": "2 entries; newest: Added user bb1@kent.edu."
+    },
+    {
+      "id": "TC-UC27-002",
+      "uc": "UC-27",
+      "ok": true,
+      "actual": "CSV header: When,Actor,Action,Target,Details"
+    },
+    {
+      "id": "TC-UC27-003",
+      "uc": "UC-27",
+      "ok": true,
+      "actual": "Refused: “Only catalog admins can manage users.”"
+    },
+    {
+      "id": "TC-UC28-001",
+      "uc": "UC-28",
+      "ok": true,
+      "actual": "20 catalog rows validated as updates."
+    },
+    {
+      "id": "TC-UC28-002",
+      "uc": "UC-28",
+      "ok": true,
+      "actual": "Rejected: “BAD” isn’t a course code like MKTG 45099. The title is blank."
+    },
+    {
+      "id": "TC-UC28-003",
+      "uc": "UC-28",
+      "ok": true,
+      "actual": "Both rejected: prerequisite loop."
+    }
+  ]
+}

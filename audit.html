@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Audit log · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/audit.js"></script>
+  </head>
+  <body data-page="audit">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Catalog admin</p>
+            <h1 class="page-title">Audit log<span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Every published catalog change, newest first, so any mistake can be traced and fixed.</p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="btn btn-secondary" id="export"><i data-icon="download" class="icon-sm"></i>Export CSV</button>
+          </div>
+        </header>
+        <div id="log"></div>
+      </div>
+    </main>
+  </body>
+</html>

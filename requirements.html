@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Degree requirements · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/requirements.js"></script>
+  </head>
+  <body data-page="requirements">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Choose your destination</p>
+            <h1 class="page-title"><span id="degree-name"></span><span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Every requirement for your degree from Kent’s 2026–27 catalog. A course counts once toward your 120 credits but can satisfy more than one requirement. Only completed courses count toward completion.</p>
+          </div>
+        </header>
+
+        <section class="card card-pad degree-strip" aria-labelledby="degprog-h">
+          <div>
+            <p class="eyebrow" id="degprog-h">Degree progress</p>
+            <p class="row mt-1" style="--gap: 12px; align-items: baseline">
+              <span class="big-pct" id="earned-pct"></span>
+              <span class="small muted" id="earned-line"></span>
+            </p>
+            <p class="small muted mt-2" id="upper-line"></p>
+          </div>
+          <div class="compare-box">
+            <i data-icon="compass" class="icon-lg"></i>
+            <div>
+              <p style="font-weight: 700" id="pathway-name"></p>
+              <a href="overview.html#carry">Compare majors on Overview <i data-icon="arrow-right" class="icon-xs"></i></a>
+            </div>
+          </div>
+        </section>
+
+        <ul class="req-cards" aria-label="Requirement summary" id="cards"></ul>
+
+        <div class="legend" aria-label="Legend" id="legend"></div>
+
+        <div class="stack" style="--gap: 24px" id="checklists"></div>
+      </div>
+    </main>
+  </body>
+</html>

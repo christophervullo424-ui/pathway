@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curriculum catalog · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/admin.js"></script>
+  </head>
+  <body data-page="admin">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Catalog admin · Kent 2026–27</p>
+            <h1 class="page-title">Curriculum catalog<span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Edit courses as drafts. Students see a change only after you publish it, and every publish is written to the audit log.</p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="btn btn-secondary" id="import-csv"><i data-icon="cloud-upload" class="icon-sm"></i>Import CSV</button>
+            <button type="button" class="btn btn-primary" id="add-course"><i data-icon="plus" class="icon-sm"></i>Add course</button>
+          </div>
+        </header>
+
+        <section class="unpublished" aria-labelledby="unpub-h" id="unpublished"></section>
+
+        <div class="filter-top">
+          <div class="search">
+            <i data-icon="search" class="icon"></i>
+            <input type="search" class="input" id="query" aria-label="Search courses by code or title" placeholder="Search by code or title" />
+          </div>
+          <div class="advisor-major">
+            <label for="dept" class="sr-only">Subject</label>
+            <select id="dept" class="select"></select>
+          </div>
+        </div>
+
+        <div class="table-card table-scroll">
+          <table class="data-table">
+            <caption class="sr-only">Courses in the catalog</caption>
+            <thead>
+              <tr>
+                <th scope="col">Code</th>
+                <th scope="col">Title</th>
+                <th scope="col" class="hide-sm">Credits</th>
+                <th scope="col" class="hide-lg">Prerequisites</th>
+                <th scope="col" class="hide-md">Kent Core</th>
+                <th scope="col">Status</th>
+                <th scope="col"><span class="sr-only">Edit</span></th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

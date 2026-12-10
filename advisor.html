@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My advisees · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/advisor.js"></script>
+  </head>
+  <body data-page="advisor">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Advising</p>
+            <h1 class="page-title">My advisees<span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Students assigned to you. Open a roadmap to comment on specific courses, then approve it or ask for changes.</p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="btn btn-secondary" id="export"><i data-icon="download" class="icon-sm"></i>Export list</button>
+          </div>
+        </header>
+
+        <div class="stat-grid" style="margin-top: 0" id="stats"></div>
+
+        <div class="filter-card">
+          <div class="filter-top">
+            <div class="search">
+              <i data-icon="search" class="icon"></i>
+              <input type="search" class="input" id="query" aria-label="Search advisees by name or student ID" placeholder="Search by name or student ID" />
+            </div>
+            <div class="advisor-major">
+              <label for="major-filter" class="sr-only">Major</label>
+              <select id="major-filter" class="select"></select>
+            </div>
+          </div>
+          <div class="filter-row" id="status-filters"></div>
+        </div>
+
+        <div class="table-card">
+          <div class="advisee-head" aria-hidden="true">
+            <span>Student</span><span>Major</span><span>Plan completion</span><span>Flags</span><span>Status</span><span>Submitted</span><span></span>
+          </div>
+          <div id="advisee-list"></div>
+        </div>
+        <p class="tiny muted">Apart from the plan made in the student workspace, every advisee here is a fictional sample student.</p>
+      </div>
+    </main>
+  </body>
+</html>

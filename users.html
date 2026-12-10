@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Users &amp; roles · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/users.js"></script>
+  </head>
+  <body data-page="users">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Catalog admin</p>
+            <h1 class="page-title">Users &amp; roles<span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Everyone signs in with a Kent email and has one role. Students are assigned to an advisor, and advisors only see their own students. Every change is written to the audit log.</p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="btn btn-primary" id="add-user"><i data-icon="plus" class="icon-sm"></i>Add user</button>
+          </div>
+        </header>
+
+        <div class="stat-grid" style="margin-top: 0" id="stats"></div>
+
+        <div class="filter-top">
+          <div class="search">
+            <i data-icon="search" class="icon"></i>
+            <input type="search" class="input" id="query" aria-label="Search users by name or email" placeholder="Search by name or email" />
+          </div>
+          <div class="advisor-major">
+            <label for="role-filter" class="sr-only">Role</label>
+            <select id="role-filter" class="select">
+              <option value="all">All roles</option>
+              <option value="student">Students</option>
+              <option value="advisor">Advisors</option>
+              <option value="admin">Catalog admins</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-card table-scroll">
+          <table class="data-table users-table">
+            <caption class="sr-only">PATHWAY users</caption>
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Kent email</th>
+                <th scope="col">Role</th>
+                <th scope="col">Advisor</th>
+                <th scope="col"><span class="sr-only">Remove</span></th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

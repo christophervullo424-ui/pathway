@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Set up your plan · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/setup.js"></script>
+  </head>
+  <body data-page="setup">
+    <div class="ring-deco onboard-ring" aria-hidden="true"></div>
+    <header class="wrap public-header" style="position: relative">
+      <a href="index.html" aria-label="PATHWAY home"><span data-logo data-size="24"></span></a>
+      <button type="button" class="sign-out-link" id="sign-out"><i data-icon="log-out" class="icon-sm"></i>Sign out</button>
+    </header>
+    <main class="wrap onboard-main">
+      <div class="onboard-inner" id="frame">
+        <div class="onboard-steps" id="steps" hidden>
+          <p id="step-text"></p>
+          <div aria-hidden="true" id="step-bars"></div>
+        </div>
+        <form class="onboard-card" id="card" novalidate>
+          <div class="onboard-body">
+            <p class="eyebrow" id="eyebrow"></p>
+            <h1 id="title" tabindex="-1"></h1>
+            <p class="onboard-desc" id="desc"></p>
+            <div class="onboard-content" id="content"></div>
+          </div>
+          <div class="onboard-foot">
+            <div id="foot-start"></div>
+            <button type="submit" class="btn btn-primary" id="next"><span>Continue</span><i data-icon="arrow-right" class="icon-sm"></i></button>
+          </div>
+        </form>
+        <p data-disclaimer></p>
+      </div>
+    </main>
+  </body>
+</html>

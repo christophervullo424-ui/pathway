@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Course library · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/courses.js"></script>
+  </head>
+  <body data-page="courses">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Choose what comes next</p>
+            <h1 class="page-title">Course library<span class="dot-blue" aria-hidden="true">.</span></h1>
+            <p class="page-desc" id="intro"></p>
+          </div>
+          <p class="count-card"><i data-icon="book-open" class="icon-sm"></i><strong id="course-count"></strong> courses</p>
+        </header>
+
+        <div class="filter-dock">
+          <div class="filter-card">
+            <div class="filter-top">
+              <div class="search">
+                <i data-icon="search" class="icon"></i>
+                <input type="search" class="input" id="query" aria-label="Search courses" placeholder="Search by course name or code" />
+              </div>
+              <div class="adding-to" id="adding-to"></div>
+            </div>
+            <div class="filter-row" id="filters"></div>
+          </div>
+        </div>
+
+        <p class="note-line"><i data-icon="info" class="icon-sm"></i>Courses, credits and prerequisites follow Kent State’s 2026–27 catalog. Kent Core courses shown are a selection; Kent’s catalog lists every approved course. Confirm details with your advisor before you register.</p>
+
+        <div id="results" class="stack" style="--gap: 32px"></div>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overview · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/overview.js"></script>
+  </head>
+  <body data-page="overview">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Your PATHWAY workspace</p>
+            <h1 class="page-title">Welcome back, <span class="welcome-name" id="first-name"></span><span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc" id="intro"></p>
+          </div>
+        </header>
+
+        <p class="callout callout-info" id="suggestion-note" hidden></p>
+
+        <section class="card card-pad" aria-labelledby="earned-h" id="earned">
+          <div class="earned-head">
+            <div>
+              <h2 id="earned-h" class="card-title">Earned degree progress</h2>
+              <p class="small muted mt-1" id="earned-line"></p>
+            </div>
+            <p class="earned-pct" id="earned-pct"></p>
+          </div>
+          <div class="mt-4" id="earned-bar"></div>
+          <ul class="legend mt-3" id="earned-legend"></ul>
+          <div class="stat-grid" id="stats"></div>
+          <p class="tiny muted mt-4">Earned progress counts finished courses only. Planned courses show up in your mapped progress.</p>
+        </section>
+
+        <section class="card card-pad goals-card" aria-labelledby="goals-h" id="goals"></section>
+
+        <div class="grid-split">
+          <section class="destination on-indigo" aria-labelledby="where-h">
+            <div class="ring-deco" aria-hidden="true"></div>
+            <div class="destination-inner">
+              <div style="max-width: 448px">
+                <p id="where-h" class="eyebrow eyebrow-yellow">Where you’re going</p>
+                <h2 id="major-name"></h2>
+                <p class="lede" id="where-line"></p>
+                <div class="hero-actions">
+                  <a href="plan.html" class="btn btn-accent"><span>Open my plan</span><i data-icon="arrow-right" class="icon-sm"></i></a>
+                  <a href="requirements.html" class="btn btn-on-indigo">Degree requirements</a>
+                </div>
+              </div>
+              <div id="mapped-ring"></div>
+            </div>
+          </section>
+
+          <section class="card card-pad" aria-labelledby="glance-h" style="display: flex; flex-direction: column">
+            <p class="eyebrow">At a glance</p>
+            <h2 id="glance-h" class="card-title mt-1">Requirements</h2>
+            <ul class="glance-list" id="glance"></ul>
+            <div class="glance-foot" id="glance-foot"></div>
+          </section>
+        </div>
+
+        <div class="grid-split is-even" id="course-lists"></div>
+
+        <section class="card card-pad" aria-labelledby="carry-h" id="carry">
+          <p class="eyebrow">Explore your options</p>
+          <h2 id="carry-h" class="mt-1" style="font-size: 24px">What carries over?</h2>
+          <p class="small muted mt-1" style="max-width: 576px">See how your finished and in-progress courses would count under another major.</p>
+          <div class="major-tabs" role="tablist" aria-label="Compare majors" id="major-tabs"></div>
+          <div class="carry-panel" role="tabpanel" id="carry-panel"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

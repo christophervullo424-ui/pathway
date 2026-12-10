@@ -1,0 +1,5 @@
+# Netlify settings for PATHWAY. The site is plain files with no build step,
+# so Netlify serves the repo folder as it is and runs nothing first.
+[build]
+  publish = "."
+  command = ""

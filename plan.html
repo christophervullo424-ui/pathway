@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My plan · PATHWAY</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/pages/plan.js"></script>
+  </head>
+  <body data-page="plan">
+    <main id="main">
+      <div class="page">
+        <header class="page-header">
+          <div class="page-header-text">
+            <p class="eyebrow">Your degree, your tempo</p>
+            <h1 class="page-title">My plan<span class="dot" aria-hidden="true">.</span></h1>
+            <p class="page-desc">Build a path that feels possible now and useful later. Move things around as your plans change.</p>
+          </div>
+          <div class="plan-actions">
+            <button type="button" class="btn btn-accent btn-lg" id="generate"><i data-icon="sparkles" class="icon-lg"></i>Generate route</button>
+            <a href="courses.html" class="btn btn-secondary btn-lg"><i data-icon="plus" class="icon-sm"></i>Add a course</a>
+          </div>
+        </header>
+
+        <div>
+          <ul class="summary-chips" id="summary-chips"></ul>
+          <p class="tiny muted mt-3">Semester totals include every recorded course. Degree percentages count only credits that apply to your major.</p>
+        </div>
+
+        <div class="plan-layout">
+          <div>
+            <section class="card card-pad" id="suggestions" aria-labelledby="suggestions-h" style="margin-bottom: 16px" hidden></section>
+            <div class="semesters" id="semesters"></div>
+            <div class="add-semester-row mt-4">
+              <button type="button" class="add-semester dashed" id="add-semester"><i data-icon="plus" class="icon-sm"></i>Add new semester</button>
+              <button type="button" class="btn btn-ghost" id="add-summer" hidden><i data-icon="sun-medium" class="icon-sm"></i>Add a summer term</button>
+            </div>
+            <p class="callout callout-info mt-4" id="no-upcoming" hidden></p>
+          </div>
+          <aside class="plan-aside" aria-label="Plan summary">
+            <section class="card card-pad" aria-labelledby="completion-h">
+              <p class="eyebrow">Planning only</p>
+              <div class="row mt-3" style="--gap: 20px; flex-wrap: nowrap">
+                <div id="completion-ring"></div>
+                <div>
+                  <h2 id="completion-h" class="card-title-sm">Plan completion</h2>
+                  <p class="small mt-1" id="completion-line"></p>
+                </div>
+              </div>
+              <p class="tiny muted mt-4">Counts completed, in-progress and planned courses. Your earned progress is separate.</p>
+              <a href="overview.html" class="details-link mt-3">View earned progress <i data-icon="arrow-right" class="icon-xs"></i></a>
+            </section>
+            <section class="card card-pad" aria-labelledby="route-h" id="route-check"></section>
+            <section class="card card-pad" aria-labelledby="review-h" id="review-panel"></section>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

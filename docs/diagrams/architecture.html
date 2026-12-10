@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- Source for Deliverable 2, Figure 1 (PATHWAY three-tier architecture).
+     Render at 768×1024 CSS px with device scale factor 2 to get PATHWAY_Architecture.png (1536×2048). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PATHWAY Architecture</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --navy: #2a1fa6; --cream: #f7f3ea; --gold: #a8740f; --ink: #1f2430; --muted: #555b66; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 768px; height: 1024px; background: #fff; font-family: Inter, Helvetica, Arial, sans-serif; color: var(--ink); padding: 8px 14px 0; }
+  h1 { text-align: center; color: var(--navy); font-size: 25px; font-weight: 800; letter-spacing: -0.2px; }
+  .sub { text-align: center; color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+  .tier { border: 3px solid var(--navy); border-radius: 12px; background: var(--cream); padding: 9px 12px 11px; }
+  .tier h2 { color: var(--navy); font-size: 21px; font-weight: 800; }
+  .tech { color: var(--muted); font-style: italic; font-size: 12.5px; margin: 2px 0 9px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
+  .box { background: #fff; border: 2px solid var(--navy); border-radius: 7px; padding: 8px 6px; text-align: center; min-height: 100px; display: flex; flex-direction: column; justify-content: center; }
+  .box b { display: block; color: var(--navy); font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  .box span { display: block; font-size: 12.5px; line-height: 18.5px; }
+  .link { display: flex; align-items: center; gap: 12px; padding: 0 0 0 214px; height: 40px; color: var(--navy); font-weight: 700; font-size: 13.5px; }
+  .arrow { width: 14px; height: 34px; position: relative; }
+  .arrow::before { content: ''; position: absolute; left: 5.5px; top: 5px; bottom: 5px; width: 3px; background: var(--navy); }
+  .arrow::after { content: ''; position: absolute; left: 0; top: 0; width: 0; height: 0; border: 7px solid transparent; border-bottom-color: var(--navy); border-top: 0; }
+  .arrow i { position: absolute; left: 0; bottom: 0; width: 0; height: 0; border: 7px solid transparent; border-top-color: var(--navy); border-bottom: 0; }
+  .ext { margin-top: 10px; border: 3px dashed var(--gold); border-radius: 12px; padding: 9px 12px 11px; }
+  .ext h2 { color: var(--gold); font-size: 20px; font-weight: 800; }
+  .ext .grid { grid-template-columns: repeat(3, 1fr); }
+  .ext .box { border-color: var(--gold); min-height: 118px; }
+  .ext .box b { color: var(--gold); }
+  .ext .box em { display: block; font-style: normal; color: var(--gold); font-weight: 700; font-size: 12px; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <h1>Kent State PATHWAY: Three-Tier Web Architecture</h1>
+  <p class="sub">Users: Students · Advisors · Catalog Admins &nbsp;(desktop &amp; mobile browsers)</p>
+
+  <section class="tier">
+    <h2>1. PRESENTATION LAYER</h2>
+    <p class="tech">React (Vite) · Tailwind CSS · shadcn/Radix UI · responsive web, no native app</p>
+    <div class="grid">
+      <div class="box"><b>Student UI</b><span>Setup · Overview</span><span>My plan · Goals</span><span>Course library</span><span>Degree requirements</span></div>
+      <div class="box"><b>Advisor UI</b><span>My advisees</span><span>Review queue</span><span>Roadmap review</span><span>Insights</span></div>
+      <div class="box"><b>Admin UI</b><span>Curriculum catalog</span><span>CSV import</span><span>Users &amp; roles</span><span>Audit log</span></div>
+      <div class="box"><b>Shared UI</b><span>Pop-ups · toasts</span><span>Status pills</span><span>Inline validation</span></div>
+    </div>
+  </section>
+
+  <div class="link"><div class="arrow"><i></i></div>HTTPS · REST/JSON API · FlashLine session token</div>
+
+  <section class="tier">
+    <h2>2. APPLICATION LAYER</h2>
+    <p class="tech">Node.js + Express REST API · FlashLine SSO middleware · role-based route guards</p>
+    <div class="grid">
+      <div class="box"><b>Auth &amp; RBAC</b><span>Verifies FlashLine</span><span>session token</span><span>Role checks</span></div>
+      <div class="box"><b>Plan service</b><span>Load &amp; save plan</span><span>Course status · goals</span><span>Start over</span></div>
+      <div class="box"><b>Route engine</b><span>Generate route</span><span>Course load + scope</span><span>Preview before save</span></div>
+      <div class="box"><b>Rules validator</b><span>Prerequisites · grades</span><span>Standing · 21-credit limit</span><span>Roadblock warnings</span></div>
+      <div class="box"><b>Progress calc.</b><span>Earned vs. mapped</span><span>"What carries over?"</span></div>
+      <div class="box"><b>Advisor workflow</b><span>Comments · messages</span><span>Request changes</span><span>Approve roadmap</span></div>
+      <div class="box"><b>Catalog service</b><span>Draft → publish</span><span>CSV import</span><span>Audit logging</span></div>
+      <div class="box"><b>Insights engine</b><span>Advisor insights</span><span>Trends across plans</span></div>
+    </div>
+  </section>
+
+  <div class="link"><div class="arrow"><i></i></div>Parameterized SQL queries · transactions</div>
+
+  <section class="tier">
+    <h2>3. DATA LAYER</h2>
+    <p class="tech">PostgreSQL relational database · foreign keys &amp; constraints</p>
+    <div class="grid">
+      <div class="box"><b>Users &amp; roles</b><span>Users</span><span>Roles</span><span>AdvisorAssignments</span></div>
+      <div class="box"><b>Curriculum</b><span>Courses</span><span>Prerequisites</span><span>Majors</span><span>RequirementGroups</span></div>
+      <div class="box"><b>Student plans</b><span>Plans · PlanSemesters</span><span>PlanCourses</span><span>CourseRecords</span><span>Comments</span></div>
+      <div class="box"><b>Ops &amp; analytics</b><span>AuditLog</span><span>CatalogDrafts</span><span>InsightAggregates</span></div>
+    </div>
+  </section>
+
+  <section class="ext">
+    <h2>EXTERNAL SERVICES</h2>
+    <p class="tech">Systems outside PATHWAY that the tiers above connect to</p>
+    <div class="grid">
+      <div class="box"><b>Kent State FlashLine SSO</b><span>Single sign-on for</span><span>students, advisors,</span><span>and admins</span><em>↔ Presentation + Application</em></div>
+      <div class="box"><b>Replit Deployments</b><span>Hosts frontend + API</span><span>HTTPS · autoscaling</span><em>↔ Application layer</em></div>
+      <div class="box"><b>Kent State records</b><span>Official course catalog</span><span>Student academic records</span><em>↔ Data layer (scheduled import)</em></div>
+    </div>
+  </section>
+</body>
+</html>
