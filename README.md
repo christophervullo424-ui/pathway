@@ -8,6 +8,22 @@ PATHWAY is written in **plain HTML, CSS and JavaScript**. There is no framework,
 
 > PATHWAY is built for Kent State's College of Business, starting with its six B.B.A. majors.
 
+## Testing
+
+PATHWAY was a five-person team project. I was the site developer and did the testing, with AI assistance from Claude Code.
+
+I tested sign-in, the planner's credit and prerequisite rules, saved plans, advisor reviews, and admin publishing.
+
+| Tests | How many | How to run them |
+|---|---|---|
+| Rule tests: the planner's logic, in code | 217 | `npm test` |
+| Browser tests: the site in a real browser, with Playwright | 27 | [Setup and commands](#browser-tests) |
+| Test plan: cases for all 28 use cases, run by a script | 104 | `node tools/testplan/run.mjs` |
+
+GitHub runs the rule tests and the browser tests on every pull request and every push to `main`.
+
+**Read more:** [Test plan](docs/TEST-PLAN.md) · [Bug reports](e2e/bug-reports)
+
 ## Run it
 
 Browsers block JavaScript modules opened straight from a folder, so serve the folder with any local web server. Pick one:
@@ -31,6 +47,49 @@ npm test
 ```
 
 The tests cover the planner rules: progress and double counting, prerequisites with class standing and grade minimums, route generation, switching majors, notifications and the saved data. They use Node's built-in test runner.
+
+## Browser tests
+
+The tests above check the planner's rules in code. The tests in [`e2e/`](e2e) open PATHWAY in a real browser and use it the way a student, advisor or admin would. They're written with [Playwright](https://playwright.dev): 27 checks in 8 files.
+
+| Test | Side | What it covers |
+|---|---|---|
+| [1. Sign-in](e2e/tests/01-sign-in.spec.js) | All | The right emails get in, the wrong ones are refused, and the admin page is closed to students |
+| [2. Setup](e2e/tests/02-setup.spec.js) | Student | A new plan and a completed course are still there after a refresh |
+| [3. Planner rules](e2e/tests/03-planner-rules.spec.js) | Student | Missing prerequisites are refused, and a semester can reach 21 credits but not 22 |
+| [4. Generate route](e2e/tests/04-generate-route.spec.js) | Student | The saved route matches its preview and covers all 120 credits |
+| [5. Saved plan](e2e/tests/05-saved-plan.spec.js) | Student | A refused sign-in never deletes a saved plan |
+| [6. Submit for review](e2e/tests/06-submit-for-review.spec.js) | Student and advisor | The advisor's open tab updates by itself, and other advisors can't see the plan |
+| [7. Advisor review](e2e/tests/07-advisor-review.spec.js) | Advisor | Requesting changes needs a comment, and changes made after approval are flagged |
+| [8. Publishing](e2e/tests/08-admin-publish.spec.js) | Admin | Course edits stay drafts until published, then reach students and the audit log |
+
+### Run them
+
+```bash
+cd e2e
+npm install
+npx playwright install chromium
+npm test
+```
+
+The tests start their own copy of PATHWAY on your computer, so they never touch the live site. Playwright is only needed for these tests, not to run PATHWAY.
+
+### A bug they caught
+
+Choosing **Start a new plan** with an advisor's email was refused, but the student's saved plan was deleted anyway. The page cleared the old plan before it checked the email. Test 5 failed until the order was fixed, and passes now. See the [bug report](e2e/bug-reports/BUG-01-refused-sign-in-deletes-plan.md).
+
+### How the tests were checked
+
+A test that can't fail isn't worth much. PATHWAY's code was broken on purpose in throwaway copies, for example by raising the credit limit to 22 or letting students see drafts, to confirm the tests noticed.
+
+### Limits
+
+- They run in Chromium only, not Firefox, Safari or phones.
+- The two-tab tests share one browser, because PATHWAY saves everything there and has no server.
+
+### AI assistance
+
+These tests, the bug report and the fix were written with help from Claude Code, an AI coding assistant.
 
 ## Try it
 
