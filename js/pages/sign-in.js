@@ -77,8 +77,10 @@ $('#replace').addEventListener('click', async () => {
     danger: true,
   });
   if (!ok) return;
+  // Sign in first: a refused email must not cost the student their saved plan.
+  if (!signIn('student')) return;
   store.startOver();
-  go('student', setupUrl);
+  location.href = setupUrl;
 });
 for (const btn of $$('[data-open-role]')) btn.addEventListener('click', () => go(btn.dataset.openRole, `${btn.dataset.openRole}.html`));
 for (const el of $$('[data-disclaimer]')) el.replaceWith(disclaimer());

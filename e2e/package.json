@@ -1,0 +1,14 @@
+{
+  "name": "pathway-e2e",
+  "private": true,
+  "description": "Browser tests for PATHWAY, written with Playwright.",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:watch-it-run": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}
